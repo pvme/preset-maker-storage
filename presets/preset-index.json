@@ -4732,10 +4732,6 @@
     "presetName": "Hard Clues - Ranged"
   },
   {
-    "presetId": "LFFQjWQWh1xvXyGcANc8",
-    "presetName": "Medium Clue Preset"
-  },
-  {
     "presetId": "eb0bacd9-e15b-482e-9ddf-95150690b9b8",
     "presetName": "AFK Necro Sanguine Werewolves"
   },
@@ -5086,5 +5082,9 @@
   {
     "presetId": "9LUZynoZp7ufZODhijcq",
     "presetName": "BIS Elites w/o Skips"
+  },
+  {
+    "presetId": "LFFQjWQWh1xvXyGcANc8",
+    "presetName": "Medium Clue Preset"
   }
 ]
