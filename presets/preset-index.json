@@ -4732,10 +4732,6 @@
     "presetName": "Hard Clues - Ranged"
   },
   {
-    "presetId": "a422be9d-f498-4220-8f07-7358bfa9cb06",
-    "presetName": "Easy Clues"
-  },
-  {
     "presetId": "LFFQjWQWh1xvXyGcANc8",
     "presetName": "Medium Clue Preset"
   },
@@ -5086,5 +5082,9 @@
   {
     "presetId": "1e5db728-1aaf-403b-992c-591d764e22db",
     "presetName": "Duo Melee Ranged Solak"
+  },
+  {
+    "presetId": "a422be9d-f498-4220-8f07-7358bfa9cb06",
+    "presetName": "Easy Clues"
   }
 ]
