@@ -1,6 +1,6 @@
 {
   "presetName": "Hard Clues - Magic",
-  "presetNotes": "- Pre-summon Meerkats Familiar with scrolls in them. Useful to skip wizards during coordinate clues.\n- You can put Spirit attraction potions in an Arcane potion cauldron which allows the player to multi-drink for up to 60 minutes\n\n<span>Depending on preference/viability:<br /></span>- Master Farmer Hat :masterfarmerhat: can be replaced with Wicked hood :wickedhood: which can teleport you to rune altars when charged with wicked hood tokens, making it ideal for quick nature altar access.",
+  "presetNotes": "- If using Mobile <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/689501908628799488.png?v=1\" /> you don't need Shadow's Grace <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/895999229737185280.png?v=1\" />\n- You can put Spirit attraction potions and extreme overload salves in an Arcane potion cauldron which allows you to multi-drink for up to 60 minutes",
   "equipmentSlots": [
     {
       "id": "masterfarmerhat"
@@ -139,17 +139,17 @@
     {
       "slotType": "inventory",
       "slotIndex": 3,
-      "description": "Tree Gnome Village (1) | Tree Gnome Stronghold (2) | Etceteria (7, If not using Enchanted Lyre) <span>| </span>Brimhaven (8)"
+      "description": "Acts as a portable spirit tree usable anywhere and can travel to any spirit tree location\n\nUsed for Tree Gnome Village (1) | Tree Gnome Stronghold (2) | Etceteria (7, If not using Enchanted Lyre) <span>| </span>Brimhaven (8)"
     },
     {
       "slotType": "inventory",
       "slotIndex": 4,
-      "description": "<br />"
+      "description": "Can be used on various teleport tablets to \"chip\" them and alter their destination, and to be charged with up to 1000 of each \"chipped\" tablet"
     },
     {
       "slotType": "inventory",
       "slotIndex": 6,
-      "description": "<span>Automatically collects automatically collects Catalyst of alteration procs from the Scripture of Bik whilst solving</span>"
+      "description": "Instantly resets the cooldown of Surge, Escape, Dive and Bladed Dive and reduces the cooldown of both to 1.2 seconds (2 game ticks) for 6 seconds (10 game ticks)"
     },
     {
       "slotType": "inventory",
@@ -159,17 +159,17 @@
     {
       "slotType": "inventory",
       "slotIndex": 9,
-      "description": "<span>See fairy rings setup</span>"
+      "description": "<br />"
     },
     {
       "slotType": "inventory",
       "slotIndex": 10,
-      "description": "Has unlimited teleports, u<span>sed for Hamid located in the Worker District</span>"
+      "description": "<span>Provides unlimited teleports to</span><span> different districts around Menaphos\n</span><span>\nU</span><span>sed for Hamid located in the Worker District</span>"
     },
     {
       "slotType": "inventory",
       "slotIndex": 11,
-      "description": "Wilderness Steps or <img title=\"sbsancients\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/859483781395120129.png?v=1\" /> to Ancient Spellbook"
+      "description": "Teleports the player to a random Wilderness obelisk\n\nIf the player has completed the Hard Wilderness achievements, they will be able to select which obelisk to teleport to\n\nCan be substituted with tradeable Obelisk Shards\n\nCan be used for various Wilderness Steps or use Spellbook Swap <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/859483781395120129.png?v=1\" /> to Ancient Spellbook"
     },
     {
       "slotType": "inventory",
@@ -179,32 +179,32 @@
     {
       "slotType": "inventory",
       "slotIndex": 14,
-      "description": "Obtained from Pyramid Plunder which has 60 charges for convenience | <span>Used for Jalsavrah (1)</span>"
+      "description": "<span>Obtained from Pyramid Plunder\n\nThe sceptre has 10 teleport charges when fully charged, which is increased to 20 with medium Desert achievements completed, and further to 60 with hard Desert achievements completed\n</span>\n <span>Used for Jalsavrah (1)</span>"
     },
     {
       "slotType": "inventory",
       "slotIndex": 15,
-      "description": "See passage of the abyss setup"
+      "description": "<div>- Enlightened amulet</div><div>- Ring of respawn</div><div>- Ring of duelling</div><div>- Games necklace</div><div>- Dig Site pendant</div>"
     },
     {
       "slotType": "inventory",
       "slotIndex": 16,
-      "description": "<span>See passage of the abyss setup</span>"
+      "description": "<div>- Skills necklace</div><div>- Amulet of Glory</div><div>- Combat bracelet</div><div>- Traveller's necklace</div>"
     },
     {
       "slotType": "inventory",
       "slotIndex": 17,
-      "description": "Used for Lletya | Iorwerth"
+      "description": "Provides unlimited teleports to elven village of Lletya and each clan district in the elven city of Prifddinas\n\nUsed for Lletya | Iorwerth"
     },
     {
       "slotType": "inventory",
       "slotIndex": 18,
-      "description": "Karamja gloves 3+"
+      "description": "<div>Provides unlimited teleports to the Shilo Village underground mine</div><div><br /></div><div>Can be substituted with Karamja gloves 3</div>"
     },
     {
       "slotType": "inventory",
       "slotIndex": 19,
-      "description": "If you only use 1 powerburst out of 2, you can bring grand seed pods instead. Personal Choice"
+      "description": "Instantly resets the cooldown of Surge, Escape, Dive and Bladed Dive and reduces the cooldown of both to 1.2 seconds (2 game ticks) for 6 seconds (10 game ticks)"
     },
     {
       "slotType": "inventory",
@@ -214,22 +214,22 @@
     {
       "slotType": "inventory",
       "slotIndex": 21,
-      "description": "Used as a Barge Switch"
+      "description": "<span>Can be used as a Barge Switch</span>"
     },
     {
       "slotType": "inventory",
       "slotIndex": 22,
-      "description": "<span>Bound to the Vine Bush patch in Herblore Habitat (patch condition irrelevant, can be empty, diseased, or fully grown)</span><br />"
+      "description": "<div><span>Can be bound to any Farming patch, allowing the player to teleport to it<br /><br /></span><span>Bound to the Vine Bush patch in Herblore Habitat</span>.<span> (patch condition irrelevant, can be empty, diseased, or fully grown)</span></div>"
     },
     {
       "slotType": "inventory",
       "slotIndex": 24,
-      "description": "Used for Nardah and Uzer"
+      "description": "<span>Provides unlimited teleports</span><span> to Nardah</span> and Uzer"
     },
     {
       "slotType": "inventory",
       "slotIndex": 25,
-      "description": "Used for Ecteteria | Relekka Market"
+      "description": "Used for Ecteteria | Relekka Market\n\nCan hold a maximum of 60 charges, and can be recharged at any point by offering certain raw fish to the Fossegrimen's strange altar south-west of Rellekka"
     },
     {
       "slotType": "inventory",
@@ -249,12 +249,12 @@
     {
       "slotType": "equipment",
       "slotIndex": 1,
-      "description": "<br />"
+      "description": "Has the ability to exchange the player's current active clue scroll for a new active clue scroll, of the same difficulty, consuming a charge"
     },
     {
       "slotType": "equipment",
       "slotIndex": 2,
-      "description": "<span>Overgrown Idols | Lava Flow Mine</span>"
+      "description": "Has two separately configurable teleports that can be set to the attuned destinations of the skill portals in the Max Guild garden\n\nSet to Overgrown Idols and Lava Flow Mine, with unlimited uses"
     },
     {
       "slotType": "equipment",
@@ -264,17 +264,17 @@
     {
       "slotType": "equipment",
       "slotIndex": 4,
-      "description": "<br />"
+      "description": "Has the ability to teleport directly to the clue scroll location, consuming a charge"
     },
     {
       "slotType": "equipment",
       "slotIndex": 6,
-      "description": "<br />"
+      "description": "Has the ability to automatically signal for Uri in place of performing an emote for an emote clue"
     },
     {
       "slotType": "equipment",
       "slotIndex": 7,
-      "description": "<br />"
+      "description": "Up to 1,000 of each treasure trail teleport scroll may be stored as charges within the arm guards by using the scrolls on them"
     },
     {
       "slotType": "equipment",
@@ -289,12 +289,32 @@
     {
       "slotType": "equipment",
       "slotIndex": 10,
-      "description": "<span>Tirannwn quiver 3+ | Used for Tyras Camp | Elf Camp</span>"
+      "description": "Provides unlimited teleports around Tirannwn and allows fast travel through its dense forests<br /><br />Used for Tyras Camp and the Elf Camp"
     },
     {
       "slotType": "equipment",
       "slotIndex": 11,
-      "description": "<span>Disassemble any stackable/noted item for a chance of procs during a run</span><br />"
+      "description": "Disassemble any stackable or noted item for a chance of bik procs during a run"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 23,
+      "description": "Provides unlimited teleports to the Legends' Guild"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 12,
+      "description": "Used to teleport to various Archaeology digsites and collectors"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 8,
+      "description": "Can be used to skip puzzle boxes"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 5,
+      "description": "Empty slot reserved for puzzle boxes received from NPCs"
     }
   ],
   "familiar": {
