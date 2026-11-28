@@ -1,6 +1,6 @@
 {
   "presetName": "Easy Clues",
-  "presetNotes": "- Be on Lunar Spellbook for Spellbook Swap\n- You can summon a Pack Yak and store extra pouches, Spirit Attraction potions, and Powerbursts in it to support longer solving sessions\n- You can put Spirit attraction potions in an Arcane potion cauldron which allows the player to multi-drink for up to 60 minutes",
+  "presetNotes": "- Be on Lunar Spellbook for Spellbook Swap\n- You can summon a Pack Yak and store extra pouches, Spirit Attraction potions, and Powerbursts in it to support longer solving sessions\n- You can put Spirit attraction potions in an Arcane potion cauldron which allows you to multi-drink the effect for up to 60 minutes",
   "equipmentSlots": [
     {
       "id": "naturesentinelhead"
@@ -134,7 +134,7 @@
     {
       "slotType": "inventory",
       "slotIndex": 2,
-      "description": "AIQ<br />DIS<br />CJR"
+      "description": "AIQ <span>| </span>DIS <span>| </span>CJR"
     },
     {
       "slotType": "inventory",
@@ -144,17 +144,17 @@
     {
       "slotType": "inventory",
       "slotIndex": 6,
-      "description": "<span>Automatically collects automatically collects Catalyst of alteration procs from the Scripture of Bik whilst solving</span>"
+      "description": "Instantly resets the cooldown of Surge, Escape, Dive and Bladed Dive and reduces the cooldown of both to 1.2 seconds (2 game ticks) for 6 seconds (10 game ticks)"
     },
     {
       "slotType": "inventory",
       "slotIndex": 7,
-      "description": "Attuned to Draynor Manor farming patch."
+      "description": "<div><span>Can be bound to any Farming patch, allowing the player to teleport to it<br /><br />Bound to the </span>Nightshade patch outside Draynor Manor.<span> (patch condition irrelevant, can be empty, diseased, or fully grown)</span></div>"
     },
     {
       "slotType": "inventory",
       "slotIndex": 9,
-      "description": "<span>See fairy rings setup</span>"
+      "description": "<br />"
     },
     {
       "slotType": "inventory",
@@ -164,12 +164,12 @@
     {
       "slotType": "equipment",
       "slotIndex": 1,
-      "description": "<span>Has the ability to teleport directly to the clue scroll location, consuming a charge<br /></span><br />-<img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/975284344123953164.png?v=1\" /><span>|</span><img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/976732922545586246.png?v=1\" />|<img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1091050888828813412.png?v=1\" /><span>as Max Cape Perks stored<br />- Agility Cape on Anachronia stand<br /></span><span>- Quest Point Cape has access to all teleports that were previously locked behind MQC</span>"
+      "description": "Has the ability to exchange the player's current active clue scroll for a new active clue scroll, of the same difficulty, consuming a charge<br /><br />-<img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/975284344123953164.png?v=1\" /><span>|</span><img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/976732922545586246.png?v=1\" />|<img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1091050888828813412.png?v=1\" /><span>as Max Cape Perks stored<br />- Agility Cape on Anachronia stand<br /></span><span>- Quest Point Cape has access to all teleports that were previously locked behind MQC</span>"
     },
     {
       "slotType": "equipment",
       "slotIndex": 4,
-      "description": "<span>Has the ability to teleport directly to the clue scroll</span><span> location, consuming a charge</span>"
+      "description": "Has the ability to teleport directly to the clue scroll location, consuming a charge"
     },
     {
       "slotType": "equipment",
@@ -179,12 +179,12 @@
     {
       "slotType": "equipment",
       "slotIndex": 7,
-      "description": "Ability to use teleport scrolls that are stored within the arm guards<br />"
+      "description": "Up to 1,000 of each treasure trail teleport scroll may be stored as charges within the arm guards by using the scrolls on them"
     },
     {
       "slotType": "equipment",
       "slotIndex": 8,
-      "description": "<span>Activate for unlimited </span><span>running for a randomly selected duration. Only useful for the set bonus.</span>"
+      "description": "<br />"
     },
     {
       "slotType": "equipment",
@@ -194,7 +194,127 @@
     {
       "slotType": "equipment",
       "slotIndex": 11,
-      "description": "<span>Disassemble any stackable/noted item for a chance of procs during a run</span><br />"
+      "description": "Disassemble any stackable or noted item for a chance of bik procs during a run"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 0,
+      "description": "<span>Quick Teleport set to Choking Ivy</span> for steps around North Varrock Palace\n\nEntire outfit must be swapped and worn to use its teleport functionality"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 14,
+      "description": "Entire outfit must be swapped and worn to use its teleport functionality"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 15,
+      "description": "Entire outfit must be swapped and worn to use its teleport functionality"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 21,
+      "description": "Entire outfit must be swapped and worn to use its teleport functionality"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 22,
+      "description": "Entire outfit must be swapped and worn to use its teleport functionality"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 8,
+      "description": "Can be used on various teleport tablets to \"chip\" them and alter their destination, and to be charged with up to 1000 of each \"chipped\" tablet"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 18,
+      "description": "Instantly resets the cooldown of Surge, Escape, Dive and Bladed Dive and reduces the cooldown of both to 1.2 seconds (2 game ticks) for 6 seconds (10 game ticks)"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 19,
+      "description": "Instantly resets the cooldown of Surge, Escape, Dive and Bladed Dive and reduces the cooldown of both to 1.2 seconds (2 game ticks) for 6 seconds (10 game ticks)"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 20,
+      "description": "Instantly resets the cooldown of Surge, Escape, Dive and Bladed Dive and reduces the cooldown of both to 1.2 seconds (2 game ticks) for 6 seconds (10 game ticks)"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 25,
+      "description": "Instantly resets the cooldown of Surge, Escape, Dive and Bladed Dive and reduces the cooldown of both to 1.2 seconds (2 game ticks) for 6 seconds (10 game ticks)"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 26,
+      "description": "Instantly resets the cooldown of Surge, Escape, Dive and Bladed Dive and reduces the cooldown of both to 1.2 seconds (2 game ticks) for 6 seconds (10 game ticks)"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 3,
+      "description": "Used to teleport to various Archaeology digsites and collectors"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 4,
+      "description": "<div>- Enlightened amulet</div><div>- Ring of respawn</div><div>- Ring of duelling<br />- Dig Site pendant</div>"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 3,
+      "description": "Provides unlimited teleports to the entrance of the Stronghold of Security in Gunnarsgrunn"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 12,
+      "description": "Convert the stack to other portals as needed, or use the exit to any other house portal in your player-owned house"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 13,
+      "description": "Disassemble any stackable or noted item for a chance of bik procs during a run"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 9,
+      "description": "Provides unlimited teleport to the Falador Farm"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 11,
+      "description": "<div>- Skills necklace</div><div>- Amulet of Glory</div><div>- Combat bracelet</div><div>- Traveller's necklace</div>"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 10,
+      "description": "Squashing the seed pod will take the player to the Grand Tree faster than launching it"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 16,
+      "description": "Provides unlimited teleports to the Garden of Kharid"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 2,
+      "description": "Has two separately configurable teleports that can be set to the attuned destinations of the skill portals in the Max Guild garden\n\nSet to"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 17,
+      "description": "<span>Provides teleports from Behind the Scenes to the Dwarven Mines</span>"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 23,
+      "description": "Provides unlimited teleports to the dock at Port Sarim"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 24,
+      "description": "Provides unlimited teleports to the Legends' Guild"
     }
   ],
   "familiar": {
