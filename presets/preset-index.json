@@ -4720,10 +4720,6 @@
     "presetName": "Hard Clues - Necromancy"
   },
   {
-    "presetId": "BcL1kJHwMTdFJUsz5Ohk",
-    "presetName": "Hard Clues - Magic"
-  },
-  {
     "presetId": "eb0bacd9-e15b-482e-9ddf-95150690b9b8",
     "presetName": "AFK Necro Sanguine Werewolves"
   },
@@ -5086,5 +5082,9 @@
   {
     "presetId": "bkY3nTJJdCiMHplZNA9n",
     "presetName": "Hard Clues - Ranged"
+  },
+  {
+    "presetId": "BcL1kJHwMTdFJUsz5Ohk",
+    "presetName": "Hard Clues - Magic"
   }
 ]
