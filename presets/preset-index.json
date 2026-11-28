@@ -5028,10 +5028,6 @@
     "presetName": "BIS Elites w/o Skips"
   },
   {
-    "presetId": "d30wHQL8K1SiE1akKCmS",
-    "presetName": "BIS Elites (No Sentinel) w/ Skips"
-  },
-  {
     "presetId": "a6ecfeb1-f929-4c59-a84c-0c347a414d71",
     "presetName": "Magic master clue preset"
   },
@@ -5086,5 +5082,9 @@
   {
     "presetId": "ZHpbyx5UVqnZeRLnuB3J",
     "presetName": "BIS Elites w/ Skips"
+  },
+  {
+    "presetId": "d30wHQL8K1SiE1akKCmS",
+    "presetName": "BIS Elites (No Sentinel) w/ Skips"
   }
 ]
