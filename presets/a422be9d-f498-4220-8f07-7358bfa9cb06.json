@@ -279,7 +279,7 @@
     {
       "slotType": "equipment",
       "slotIndex": 9,
-      "description": "Provides unlimited teleport to the Falador Farm"
+      "description": "Provides unlimited teleport to the Falador cabbage patch"
     },
     {
       "slotType": "inventory",
@@ -299,7 +299,7 @@
     {
       "slotType": "equipment",
       "slotIndex": 2,
-      "description": "Has two separately configurable teleports that can be set to the attuned destinations of the skill portals in the Max Guild garden\n\nSet to"
+      "description": "Has two separately configurable teleports that can be set to the attuned destinations of the skill portals in the Max Guild garden\n\nSet to Living Rock Caverns"
     },
     {
       "slotType": "inventory",
