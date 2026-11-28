@@ -1,6 +1,6 @@
 {
   "presetName": "Medium Clue Preset",
-  "presetNotes": "- Be on Lunar Spellbook for Spellbook Swap\n- You can summon a Pack Yak and store extra pouches, Spirit Attraction potions, and Powerbursts in it to support longer solving sessions\n- You can put Spirit attraction potions in an Arcane potion cauldron which allows the player to multi-drink for up to 60 minutes",
+  "presetNotes": "- Be on Lunar Spellbook for Spellbook Swap\n- You can summon a Pack Yak and store extra pouches, Spirit Attraction potions, and Powerbursts in it to support longer solving sessions\n- You can put Spirit attraction potions in an Arcane potion cauldron which allows you to multi-drink the effect for up to 60 minutes\n<div>- Make sure to leave at least 3 empty inventory slots before entering the Gnomeball arena, as it contains a challenge scroll 'Speak to a referee' and entering will unequip your weapons</div><div>- Ugthanki dung (in a bucket) is used to recharge the Camulet or Cramulet, granting 4 charges per bucket</div>",
   "equipmentSlots": [
     {
       "id": "wickedhood"
@@ -134,12 +134,12 @@
     {
       "slotType": "inventory",
       "slotIndex": 2,
-      "description": "<span>See passage of the abyss setup</span>"
+      "description": "<div>- Enlightened amulet</div><div>- Ring of respawn</div><div>- Ring of duelling</div><div>- Games necklace</div>"
     },
     {
       "slotType": "inventory",
       "slotIndex": 3,
-      "description": "<span>See passage of the abyss setup</span>"
+      "description": "<div>- Skills necklace</div><div>- Amulet of Glory</div><div>- Combat bracelet</div><div>- Dig Site pendant</div><div>- Ring of slaying</div><div>- Traveller's necklace</div>"
     },
     {
       "slotType": "inventory",
@@ -149,12 +149,12 @@
     {
       "slotType": "inventory",
       "slotIndex": 15,
-      "description": "<span>See fairy rings setup</span>"
+      "description": "<br />"
     },
     {
       "slotType": "inventory",
       "slotIndex": 20,
-      "description": "Attuned to the Fruit Tree Patch, West of Tree Gnome Village maze (patch condition irrelevant, can be empty, diseased, or fully grown)."
+      "description": "<div><span>Can be bound to any Farming patch, allowing the player to teleport to it<br /><br />Bound to the </span>Fruit Tree Patch, West of Tree Gnome Village maze.<span> (patch condition irrelevant, can be empty, diseased, or fully grown)</span></div>"
     },
     {
       "slotType": "inventory",
@@ -164,12 +164,12 @@
     {
       "slotType": "equipment",
       "slotIndex": 1,
-      "description": "<span>Has the ability to teleport directly to the clue scroll location, consuming a charge<br /></span><br /><span>-</span><img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/975284344123953164.png?v=1\" /><span>|</span><img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/976732922545586246.png?v=1\" /><span>|</span><img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1091050888828813412.png?v=1\" /><span>as Max Cape Perks stored<br />- Agility Cape on Anachronia stand<br /></span><span>- Quest Point Cape has access to all teleports that were previously locked behind MQC</span>"
+      "description": "Has the ability to exchange the player's current active clue scroll for a new active clue scroll, of the same difficulty, consuming a charge<br /><br />-<img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/975284344123953164.png?v=1\" /><span>|</span><img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/976732922545586246.png?v=1\" />|<img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1091050888828813412.png?v=1\" /><span>as Max Cape Perks stored<br />- Agility Cape on Anachronia stand<br /></span><span>- Quest Point Cape has access to all teleports that were previously locked behind MQC</span>"
     },
     {
       "slotType": "equipment",
       "slotIndex": 4,
-      "description": "<span>Has the ability to teleport directly to the clue scroll</span><span> location, consuming a charge</span>"
+      "description": "Has the ability to teleport directly to the clue scroll location, consuming a charge"
     },
     {
       "slotType": "equipment",
@@ -179,7 +179,7 @@
     {
       "slotType": "equipment",
       "slotIndex": 7,
-      "description": "<span>Ability to use teleport scrolls that are stored within the arm guards</span>"
+      "description": "Up to 1,000 of each treasure trail teleport scroll may be stored as charges within the arm guards by using the scrolls on them"
     },
     {
       "slotType": "equipment",
@@ -199,7 +199,107 @@
     {
       "slotType": "equipment",
       "slotIndex": 5,
-      "description": "<span>- If using </span><img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/689501908628799488.png?v=1\" /><span> Mobile you don't need </span><img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/895999229737185280.png?v=1\" /> <span>Shadow's Grace</span>"
+      "description": "<span>- If using </span><img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/689501908628799488.png?v=1\" /><span> Mobile you don't need </span><img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/895999229737185280.png?v=1\" /> <span>Shadow's Grace<br /><br /></span><span>- </span>Use the Glow Worm perk on an augmented off-hand as a light source"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 2,
+      "description": "Has two separately configurable teleports that can be set to the attuned destinations of the skill portals in the Max Guild garden"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 26,
+      "description": "Instantly resets the cooldown of Surge, Escape, Dive and Bladed Dive and reduces the cooldown of both to 1.2 seconds (2 game ticks) for 6 seconds (10 game ticks)"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 25,
+      "description": "Instantly resets the cooldown of Surge, Escape, Dive and Bladed Dive and reduces the cooldown of both to 1.2 seconds (2 game ticks) for 6 seconds (10 game ticks)"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 24,
+      "description": "Instantly resets the cooldown of Surge, Escape, Dive and Bladed Dive and reduces the cooldown of both to 1.2 seconds (2 game ticks) for 6 seconds (10 game ticks)"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 23,
+      "description": "Can be used on various teleport tablets to \"chip\" them and alter their destination, and to be charged with up to 1000 of each \"chipped\" tablet"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 13,
+      "description": "Used to recharge the Cramulet"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 7,
+      "description": "Convert the stack to other portals as needed, or use the exit to any other house portal in your player-owned house"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 8,
+      "description": "Convert the stack to other portals as needed, or use the exit to any other house portal in your player-owned house"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 9,
+      "description": "Convert the stack to other portals as needed, or use the exit to any other house portal in your player-owned house"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 6,
+      "description": "Provides unlimited teleports to the entrance of the Stronghold of Security in Gunnarsgrunn"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 4,
+      "description": "Used to teleport to various Archaeology digsites and collectors"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 5,
+      "description": "Provides teleports to the Desert Quarry. The amulet can be recharged using Ugthanki Dung"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 3,
+      "description": "<span>Obtained from Pyramid Plunder\n\nThe sceptre has 10 teleport charges when fully charged, which is increased to 20 with medium Desert achievements completed, and further to 60 with hard Desert achievements completed</span>"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 16,
+      "description": "Cost 1 trinkets to teleport to any of the following locations used during elites\n\n- Brutal Green Dragons -&gt; Baxtorian Falls"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 14,
+      "description": "AIQ <span>| AJR </span><span>| </span><span>AKS </span><span>| </span><span>ALS </span><span>| </span><span>BKR </span><span>| </span><span>CIP </span><span>| </span><span>CKS </span><span>| </span><span>CLS </span><span>| </span><span>DJP </span><span>| </span><span>DKP</span>"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 9,
+      "description": "If HSR is unavailable, Amulet of nature should be bound to the Tree Patch at Tree Gnome Stronghold instead"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 21,
+      "description": "Acts as a portable spirit tree usable anywhere and can travel to any spirit tree location"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 17,
+      "description": "Provides unlimited teleports to the Ectofuntus outside of Port Phasmatys"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 10,
+      "description": "Provides unlimited teleports to the Rellekka marketplace"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 0,
+      "description": "Has the ability to teleport to various runecrafting altars\n\nRequires omni teletabs or regular teleport tabs stored in the Wicked Hood to be charged"
     }
   ],
   "familiar": {
