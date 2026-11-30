@@ -30,7 +30,7 @@ jobs:
     timeout-minutes: 60
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
@@ -71,5 +71,16 @@ jobs:
         run: test $(du -sb dist | cut -f1) -le 950000000
       - uses: actions/upload-pages-artifact@v4
         with: { path: dist }
-      - uses: actions/deploy-pages@v4
+      - name: Deploy Pages
+        uses: actions/deploy-pages@v4
         id: deployment
+        continue-on-error: true
+      # The artifact service can briefly return no artifacts immediately after
+      # a successful upload. Retry publication without rebuilding or uploading.
+      - name: Wait before retrying Pages deployment
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 10
+      - name: Retry Pages deployment
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        id: deployment_retry
