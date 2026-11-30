@@ -1,0 +1,174 @@
+{
+  "presetName": "testty test",
+  "presetNotes": "Use your best t70+ hybrid armour (e.g., warpriest, gemstone, dragon rider, Trials [from May's caravan])",
+  "equipmentSlots": [
+    {
+      "id": "dragonriderhelm"
+    },
+    {
+      "id": "agilitycape"
+    },
+    {
+      "id": "aosor"
+    },
+    {
+      "id": "lanispear"
+    },
+    {
+      "id": "dragonriderbody"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "dragonriderchaps"
+    },
+    {
+      "id": "cinderbanes"
+    },
+    {
+      "id": "bootsoftrials"
+    },
+    {
+      "id": "rov"
+    },
+    {
+      "id": "wenarrows"
+    },
+    {
+      "id": ""
+    }
+  ],
+  "inventorySlots": [
+    {
+      "id": "overload"
+    },
+    {
+      "id": "poison6"
+    },
+    {
+      "id": "superrestore"
+    },
+    {
+      "id": "decimation"
+    },
+    {
+      "id": "obliteration"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "ancientshard"
+    },
+    {
+      "id": "luckpotion"
+    },
+    {
+      "id": "superrestore"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "enhancedexcalibur"
+    },
+    {
+      "id": "notepaperstack"
+    },
+    {
+      "id": "superrestore"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "graspingpouchblue"
+    },
+    {
+      "id": "springcleaner"
+    },
+    {
+      "id": "superrestore"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "sailfish"
+    }
+  ],
+  "breakdown": [
+    {
+      "slotType": "inventory",
+      "slotIndex": 21,
+      "description": "Chaos | Air | Water | Fire, runes for Fire Surge"
+    }
+  ],
+  "familiar": {
+    "id": "bloodreaver"
+  },
+  "relics": [
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "prayers": [
+    {
+      "id": "soulsplit"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "aspect": {
+    "id": ""
+  },
+  "ammoSpells": [
+    {
+      "id": "wenarrows"
+    },
+    {
+      "id": "firesurge"
+    },
+    {
+      "id": ""
+    }
+  ]
+}
