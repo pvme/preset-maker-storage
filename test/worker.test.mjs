@@ -114,6 +114,8 @@ test('deletion tombstones prevent stale Pages resurrection and block owned image
   for (const suffix of ['deleted/', `images/deleted/${hash}.webp`]) assert.equal((await routeEmbed(new Request(url(suffix)), env, origin(files))).status, 410);
   files['https://pages.test/preset-maker-storage/embeds/deleted/status.json'] = { current: true, sourceOrder: 11 };
   assert.equal((await routeEmbed(new Request(url('deleted/')), env, origin(files))).status, 200);
+  files['https://storage.test/embeds/states/deleted.json'] = { state: 'pending', sourceOrder: 12 };
+  for (const suffix of ['deleted/status.json', 'deleted/']) assert.equal((await routeEmbed(new Request(url(suffix)), env, origin(files))).status, 202);
 });
 
 test('terminal failures are visible in readiness while a previous preview stays available', async () => {

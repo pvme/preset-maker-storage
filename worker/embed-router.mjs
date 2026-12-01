@@ -66,7 +66,7 @@ export async function routeEmbed(request, env, fetchResource = fetch) {
     if (fallbackPage.ok) return deliver(fallbackPage);
   }
   const pagesStatus = pointer || status ? await json(await get(new URL(`${id}/status.json`, env.PAGES_EMBED_ORIGIN), 'GET')) : null;
-  if ((status || !pointer) && !pointer?.deleted) {
+  if (status || !pointer || pointer.deleted) {
     const state = await json(await get(new URL(`states/${id}.json`, env.GCS_EMBED_ORIGIN), 'GET'));
     if (state?.state === 'pending' && state.deadlineAt <= Date.now()) { state.state = 'failed'; state.error = 'Publication retry window expired'; }
     const superseded = pagesStatus?.current && (Boolean(state?.sourceCommit) && pagesStatus.sourceCommit === state.sourceCommit
@@ -74,6 +74,7 @@ export async function routeEmbed(request, env, fetchResource = fetch) {
     const newState = state && !superseded && (!pointer || state.sourceOrder > (pointer.sourceOrder || 0));
     if (newState && (state.state === 'failed' || state.state === 'pending')) {
       if (status) return deliver(Response.json(state, { status: state.state === 'failed' ? 503 : 202 }));
+      if (pointer?.deleted) return deliver(Response.json(state, { status: state.state === 'failed' ? 503 : 202 }));
       const previous = fallbackPage || await get(pages);
       if (previous.ok) return deliver(previous);
       return deliver(Response.json(state, { status: state.state === 'failed' ? 503 : 202 }));
