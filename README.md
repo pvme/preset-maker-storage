@@ -16,19 +16,19 @@ GCP publishing uses the same renderer as Pages; the backend pins and packages a 
 
 ### Worker route
 
-After approval, attach `worker/embed-router.mjs` as a route for `pvme.io/preset-maker-storage/embeds/*`, preserving the existing DNS/origin setup. Do not replace the site's custom domain.
+Attach `worker/embed-router.mjs` to `pvme.io/preset-maker-storage/embeds/*`, preserving existing DNS and origin settings.
 
 | Variable | Value |
 |---------|-------|
 | `GCS_EMBED_ORIGIN` | `https://storage.googleapis.com/<embed-bucket>/embeds/` |
-| `PAGES_EMBED_ORIGIN` | Verified direct Pages origin containing `embeds/`, with a trailing slash |
+| `PAGES_EMBED_ORIGIN` | `https://pvme.io/preset-maker-storage/embeds/` for the same-zone route |
 
-Verify that the Pages origin serves static files without redirecting through the Worker; `https://pvme.github.io/preset-maker-storage/embeds/` is a candidate requiring live verification.
+[Same-zone route fetches](https://developers.cloudflare.com/workers/configuration/routing/routes/) reach the existing Pages origin. Verify an untouched preset before enabling GCP; the `pvme.github.io` address redirects to `pvme.io`.
 
 * Untouched presets use Pages; updated presets use GCP pointers. Newer successful Pages snapshots win after rollback, using Git ancestry rather than timestamps.
-* GCP errors fall back to working Pages content. Failed renders retain the last good release. Deletion tombstones block stale Pages content.
+* Failures retain working Pages or GCP previews; deletion tombstones block stale content.
 * Only successful immutable images receive long-lived edge caching. HTML, status, pointers and missing/error responses bypass caching.
-* Keep the Worker and bucket through rollback. Run `npm test` for routing/generator regressions; server integration tests use the actual Worker with local filesystem origins.
+* Keep the Worker and bucket through rollback. Run `npm test` for routing/generator tests.
 
 The Pages workflow runs on relevant pushes to `main`, plus a daily reconciliation and manual force option. It generates an artefact, never commits WebPs to `main`, serializes deployments, and enforces a size budget. It fingerprints original JSON plus renderer assets, uses SHA-256 content-addressed WebPs, repairs missing cache files, removes deleted pages/unreferenced images, and keeps last-known-good previews when rendering a changed preset fails. Failed presets retry on the next run.
 
