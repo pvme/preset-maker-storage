@@ -33,7 +33,7 @@
       "id": "stalkerring"
     },
     {
-      "id": "pernixquiverblack"
+      "id": "pernixsquiverblack"
     },
     {
       "id": "scriptureofful"
@@ -56,10 +56,10 @@
       "id": "eof"
     },
     {
-      "id": "eofpurpleunorn"
+      "id": "eofpurple"
     },
     {
-      "id": "eofyellowunorn"
+      "id": "eofyellow"
     },
     {
       "id": "vestmentsofhavochood"
@@ -89,7 +89,7 @@
       "id": "vestmentsofhavocboots"
     },
     {
-      "id": "eofu"
+      "id": "eofred"
     },
     {
       "id": "blueblubber"
@@ -184,6 +184,17 @@
     },
     {
       "id": "fontoflife"
+    }
+  ],
+  "prayers": [
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
     }
   ],
   "aspect": {
