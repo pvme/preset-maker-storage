@@ -12,6 +12,24 @@ Renderer and asset edits also regenerate the current sample. Refresh the dashboa
 
 ## Publication and cache
 
+GCP publishing uses the same renderer as Pages; the backend pins and packages a committed version. See the [server README](https://github.com/pvme/preset-maker-api/blob/master/README.md#trial-setup-and-deployment-order) for configuration, deployment order and rollback.
+
+### Worker route
+
+Attach `worker/embed-router.mjs` to `pvme.io/preset-maker-storage/embeds/*`, preserving existing DNS and origin settings.
+
+| Variable | Value |
+|---------|-------|
+| `GCS_EMBED_ORIGIN` | `https://storage.googleapis.com/<embed-bucket>/embeds/` |
+| `PAGES_EMBED_ORIGIN` | `https://pvme.io/preset-maker-storage/embeds/` for the same-zone route |
+
+[Same-zone route fetches](https://developers.cloudflare.com/workers/configuration/routing/routes/) reach the existing Pages origin. Verify an untouched preset before enabling GCP; the `pvme.github.io` address redirects to `pvme.io`.
+
+* Untouched presets use Pages; updated presets use GCP pointers. Newer successful Pages snapshots win after rollback, using Git ancestry rather than timestamps.
+* Failures retain working Pages or GCP previews; deletion tombstones block stale content.
+* Only successful immutable images receive long-lived edge caching. HTML, status, pointers and missing/error responses bypass caching.
+* Keep the Worker and bucket through rollback. Run `npm test` for routing/generator tests.
+
 The Pages workflow runs on relevant pushes to `main`, plus a daily reconciliation and manual force option. It generates an artefact, never commits WebPs to `main`, serializes deployments, and enforces a size budget. It fingerprints original JSON plus renderer assets, uses SHA-256 content-addressed WebPs, repairs missing cache files, removes deleted pages/unreferenced images, and keeps last-known-good previews when rendering a changed preset fails. Failed presets retry on the next run.
 
 Run `npm test` for generator behavior tests. Old `https://presets.pvme.io?id=<id>` links cannot produce per-preset OpenGraph metadata on GitHub Pages: query-based compatibility needs a separate HTTP-level redirect/proxy during infrastructure migration.

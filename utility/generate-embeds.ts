@@ -3,6 +3,7 @@ import path from 'node:path';
 import { createCanvas, loadImage } from '@napi-rs/canvas';
 import { generateStaticEmbeds, digest } from '../embed-renderer/static-pages.mjs';
 import { makeEmbedRenderer } from '../embed-renderer/renderer.mjs';
+import { publicationVersion } from './source-version.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const source = path.resolve(process.env.PRESET_SOURCE_DIR || path.join(root, 'presets'));
@@ -12,7 +13,8 @@ const editorSiteUrl = process.env.EDITOR_SITE_URL || 'http://localhost:5173/';
 const requestedId = process.argv.includes('--id') ? process.argv[process.argv.indexOf('--id') + 1] : undefined;
 const files = (await readdir(source)).filter(n => n.endsWith('.json') && n !== 'preset-index.json').sort().filter(n => !requestedId || n === `${requestedId}.json`);
 if (requestedId && files.length !== 1) throw new Error(`Preset not found or unsafe ID: ${requestedId}`);
-const entries = await Promise.all(files.map(async name => ({ id: name.slice(0, -5), content: await readFile(path.join(source, name), 'utf8') })));
+const sourceVersion = process.env.PRESET_SOURCE_DIR ? {} : publicationVersion(root);
+const entries = await Promise.all(files.map(async name => ({ id: name.slice(0, -5), content: await readFile(path.join(source, name), 'utf8'), ...sourceVersion })));
 const assetFiles = ['embed-renderer/renderer.mjs', 'embed-renderer/lib/render-core.js', 'embed-renderer/lib/layout.js', 'embed-renderer/assets/PlayfairDisplay.ttf', 'embed-renderer/assets/Gelasio.ttf', 'embed-renderer/assets/bg.png', 'embed-renderer/assets/border-side.png', 'embed-renderer/assets/border-top.png', 'embed-renderer/assets/corner.png', 'embed-renderer/assets/presetmap_desktop.png', 'package-lock.json'];
 const rendererVersion = digest(Buffer.concat(await Promise.all(assetFiles.map(file => readFile(path.join(root, file))))));
 const icons = path.resolve(process.env.EMBED_ICON_CACHE_DIR || path.join(root, '.cache', 'embed-icons')); await mkdir(icons, { recursive: true }); const downloads = new Map();

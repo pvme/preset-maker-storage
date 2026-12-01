@@ -45,3 +45,15 @@ test('unrendered previews are pending; reused legacy records gain source revisio
   assert.equal(status.current, true);
   assert.match(status.sourceRevision, /^[a-f0-9]{64}$/);
 });
+
+test('Pages reuses unchanged images but advances snapshot ancestry, retaining the old version on render failure', async t => {
+  const { dir, options, calls } = await setup(t);
+  const version = order => ({ ...options.entries[0], sourceCommit: String(order).padStart(40, '0'), sourceOrder: order });
+  await generateStaticEmbeds({ ...options, entries: [version(1)] });
+  await generateStaticEmbeds({ ...options, entries: [version(2)] });
+  let record = JSON.parse(await readFile(path.join(dir, 'abc/status.json')));
+  assert.equal(record.sourceOrder, 2); assert.equal(calls.length, 2);
+  await generateStaticEmbeds({ ...options, entries: [{ ...version(3), content: entry('abc', 'changed').content }], renderImage: async () => { throw new Error('failed'); } });
+  record = JSON.parse(await readFile(path.join(dir, 'abc/status.json')));
+  assert.equal(record.current, false); assert.equal(record.sourceOrder, 2);
+});

@@ -25,7 +25,24 @@ concurrency:
   group: preset-embed-pages
   cancel-in-progress: false
 jobs:
+  publisher:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.publisher.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Check authoritative publisher
+        id: publisher
+        env:
+          CONFIG_URL: ${{ vars.EMBED_PUBLISHER_CONFIG_URL || 'https://us-central1-pvmebackend.cloudfunctions.net/embedPublisherConfig' }}
+        run: |
+          node utility/publisher-config.mjs "$CONFIG_URL" >> "$GITHUB_OUTPUT"
   deploy:
+    needs: publisher
+    if: needs.publisher.outputs.mode == 'pages'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     environment:
@@ -33,6 +50,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - uses: actions/configure-pages@v5
         id: pages
       - uses: actions/setup-node@v4
@@ -71,6 +89,11 @@ jobs:
         run: test $(du -sb dist | cut -f1) -le 950000000
       - uses: actions/upload-pages-artifact@v4
         with: { path: dist }
+      - name: Recheck publisher before deployment
+        env:
+          CONFIG_URL: ${{ vars.EMBED_PUBLISHER_CONFIG_URL || 'https://us-central1-pvmebackend.cloudfunctions.net/embedPublisherConfig' }}
+        run: |
+          node utility/publisher-config.mjs "$CONFIG_URL" --require-pages
       - name: Deploy Pages
         uses: actions/deploy-pages@v4
         id: deployment
@@ -79,7 +102,11 @@ jobs:
       # a successful upload. Retry publication without rebuilding or uploading.
       - name: Wait before retrying Pages deployment
         if: steps.deployment.outcome == 'failure'
-        run: sleep 10
+        env:
+          CONFIG_URL: ${{ vars.EMBED_PUBLISHER_CONFIG_URL || 'https://us-central1-pvmebackend.cloudfunctions.net/embedPublisherConfig' }}
+        run: |
+          sleep 10
+          node utility/publisher-config.mjs "$CONFIG_URL" --require-pages
       - name: Retry Pages deployment
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
