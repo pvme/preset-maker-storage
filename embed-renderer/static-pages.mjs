@@ -51,12 +51,12 @@ export async function generateStaticEmbeds({ entries, outputDir, embedSiteUrl, e
     pending: partial ? { deferred: [...(previous.pending?.deferred || [])], failed: [...(previous.pending?.failed || [])] } : { deferred: [], failed: [] } };
   const result = { rendered: 0, reused: 0, failed: 0, deferred: 0, removed: 0, changed: false, bytes: 0 };
   const referenced = new Set();
-  for (const [index, { id, content }] of entries.entries()) {
+  for (const [index, { id, content, sourceCommit, sourceOrder }] of entries.entries()) {
     const fingerprint = digest(`${rendererVersion}\n${content}`); let old = previous.entries?.[id];
     if (old) for (const layout of layouts) { const image = old.images?.[layout]; if (!image || !validImage.test(image.file) || !Number.isInteger(image.width) || !Number.isInteger(image.height)) { old = undefined; break; } try { if (!(await stat(path.join(root, image.file))).size) old = undefined; } catch (e) { if (e.code !== 'ENOENT') throw e; old = undefined; } if (!old) break; }
     let record = old, title = old?.title || 'RuneScape preset';
     if (!force && old?.fingerprint === fingerprint) {
-      record = { ...old, sourceRevision: digest(JSON.stringify(JSON.parse(content))) };
+      record = { ...old, sourceRevision: digest(JSON.stringify(JSON.parse(content))), ...(sourceCommit ? { sourceCommit, sourceOrder } : {}) };
       result.reused++;
     }
     else if (now() - started >= renderBudgetMs) { result.deferred++; next.pending.deferred.push(id); }
@@ -65,7 +65,7 @@ export async function generateStaticEmbeds({ entries, outputDir, embedSiteUrl, e
       title = String(preset.presetName || 'Unnamed preset').slice(0, 300); const images = {}, rendered = [];
       for (const layout of layouts) rendered.push([layout, await renderImage(preset, layout)]);
       for (const [layout, image] of rendered) { const file = `images/${digest(image.buffer)}.webp`; if (await writeChanged(path.join(root, file), image.buffer)) result.changed = true; images[layout] = { file, width: image.width, height: image.height }; }
-      record = { fingerprint, sourceRevision: digest(JSON.stringify(preset)), title, images }; result.rendered++;
+      record = { fingerprint, sourceRevision: digest(JSON.stringify(preset)), sequence: preset.embedSequence || 0, title, images, ...(sourceCommit ? { sourceCommit, sourceOrder } : {}) }; result.rendered++;
     } catch (error) { result.failed++; next.pending.failed.push(id); logger.warn(`Preset ${id}: ${error.message}`); }
     if (record) next.entries[id] = record;
     if (await writeChanged(path.join(root, id, 'status.json'), JSON.stringify({
@@ -73,6 +73,8 @@ export async function generateStaticEmbeds({ entries, outputDir, embedSiteUrl, e
       sourceRevision: record?.sourceRevision || null,
       revision: record?.fingerprint || null,
       images: record?.images || {},
+      sequence: record?.sequence || 0,
+      ...(record?.sourceCommit ? { sourceCommit: record.sourceCommit, sourceOrder: record.sourceOrder } : {}),
     }))) result.changed = true;
     for (const layout of layouts) { const image = record?.images[layout]; if (image) referenced.add(image.file); if (await writeChanged(path.join(root, id, layout, 'index.html'), staticEmbedHtml({ id, layout, title: record?.title || title, embedSiteUrl, editorSiteUrl, image }))) result.changed = true; }
     const landscape = record?.images?.['7x4']; if (landscape) referenced.add(landscape.file);
