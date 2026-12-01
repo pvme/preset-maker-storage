@@ -1,6 +1,6 @@
 {
   "presetName": "PVME publishing verification",
-  "presetNotes": "Temporary deployment verification preset.",
+  "presetNotes": "Authenticated production save verified",
   "equipmentSlots": [
     {
       "id": ""
@@ -165,5 +165,5 @@
       "id": ""
     }
   ],
-  "embedSequence": 1796143821800
+  "embedSequence": 1796143895231
 }
