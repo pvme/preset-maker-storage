@@ -1,6 +1,6 @@
 {
   "presetName": "PVME publishing verification",
-  "presetNotes": "Disposable performance benchmark setup",
+  "presetNotes": "Performance verification 1",
   "equipmentSlots": [
     {
       "id": ""
@@ -165,5 +165,5 @@
       "id": ""
     }
   ],
-  "embedSequence": 1796205731630
+  "embedSequence": 1796205838996
 }
