@@ -5104,10 +5104,6 @@
     "presetName": "Melee Range Amascut Preset"
   },
   {
-    "presetId": "d3885294-cb9f-4d2e-8a18-deca1f3ef90a",
-    "presetName": "PVME publishing verification"
-  },
-  {
     "presetId": "6fb5ca7d-3377-46d0-afa5-6775bedda488",
     "presetName": "Flesh-hatcher Mhekarnahz Melee Resetting"
   },
@@ -5118,5 +5114,9 @@
   {
     "presetId": "e0e9b844-1a46-41db-a6ac-42d6957e5fae",
     "presetName": "Ghrazi Blood Knights Low Effort Melee"
+  },
+  {
+    "presetId": "d3885294-cb9f-4d2e-8a18-deca1f3ef90a",
+    "presetName": "PVME publishing verification"
   }
 ]

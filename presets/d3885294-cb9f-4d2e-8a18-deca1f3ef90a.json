@@ -1,6 +1,6 @@
 {
   "presetName": "PVME publishing verification",
-  "presetNotes": "Authenticated production save verified",
+  "presetNotes": "Frontend Pages save verified",
   "equipmentSlots": [
     {
       "id": ""
@@ -165,5 +165,5 @@
       "id": ""
     }
   ],
-  "embedSequence": 1796143895231
+  "embedSequence": 1796200862956
 }
