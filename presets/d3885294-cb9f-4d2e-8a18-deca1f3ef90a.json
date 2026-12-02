@@ -1,6 +1,6 @@
 {
   "presetName": "PVME publishing verification",
-  "presetNotes": "Frontend Pages save verified",
+  "presetNotes": "Production GCP activation verified",
   "equipmentSlots": [
     {
       "id": ""
@@ -165,5 +165,5 @@
       "id": ""
     }
   ],
-  "embedSequence": 1796200862956
+  "embedSequence": 1796201508502
 }
