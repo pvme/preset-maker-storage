@@ -1,6 +1,6 @@
 {
   "presetName": "Autosave production verification - disposable",
-  "presetNotes": "Disposable verification preset; existing legacy frontend upload and guarded autosave checks.",
+  "presetNotes": "Disposable verification preset; existing legacy frontend upload and guarded autosave checks. gre",
   "equipmentSlots": [
     {
       "id": ""
@@ -165,5 +165,5 @@
       "id": ""
     }
   ],
-  "embedSequence": 1796296320518
+  "embedSequence": 1796296505094
 }
