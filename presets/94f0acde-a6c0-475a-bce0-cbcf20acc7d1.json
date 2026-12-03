@@ -1,6 +1,6 @@
 {
-  "presetName": "PvME clean URL verification - disposable",
-  "presetNotes": "Disposable production verification preset for cleaner embed URLs. Retain until Discord acceptance; safe to remove afterward.",
+  "presetName": "PvME clean URL verification v2 - disposable",
+  "presetNotes": "Version 2: eight sharks. Disposable production preset for Discord cache-busting acceptance.",
   "equipmentSlots": [
     {
       "id": ""
@@ -47,22 +47,22 @@
       "id": "shark"
     },
     {
-      "id": ""
+      "id": "shark"
     },
     {
-      "id": ""
+      "id": "shark"
     },
     {
-      "id": ""
+      "id": "shark"
     },
     {
-      "id": ""
+      "id": "shark"
     },
     {
-      "id": ""
+      "id": "shark"
     },
     {
-      "id": ""
+      "id": "shark"
     },
     {
       "id": ""
@@ -165,5 +165,5 @@
       "id": ""
     }
   ],
-  "embedSequence": 1796287516036
+  "embedSequence": 1796287895050
 }
