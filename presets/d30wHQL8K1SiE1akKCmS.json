@@ -62,7 +62,7 @@
       "id": "accel4"
     },
     {
-      "id": "skullsceptre"
+      "id": "powerburstofacceleration"
     },
     {
       "id": "passageoftheabyss(red)"
@@ -345,5 +345,6 @@
     {
       "id": ""
     }
-  ]
+  ],
+  "embedSequence": 1796304198685
 }
