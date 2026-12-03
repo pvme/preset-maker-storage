@@ -194,7 +194,7 @@
     {
       "slotType": "inventory",
       "slotIndex": 2,
-      "description": "Can be used to skip tower puzzles"
+      "description": "Give a 12.5% chance per hit to poison a Double Agent in combat"
     },
     {
       "slotType": "inventory",
@@ -350,5 +350,6 @@
     {
       "id": ""
     }
-  ]
+  ],
+  "embedSequence": 1796303755547
 }
