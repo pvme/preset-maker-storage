@@ -4972,10 +4972,6 @@
     "presetName": "PVME Preset: Melee-Ranged Hybrid Raksha"
   },
   {
-    "presetId": "b1ea7f6f-9c9c-4408-94f9-7ae7231ae895",
-    "presetName": "PVME Preset: Melee-Ranged Hybrid Raksha"
-  },
-  {
     "presetId": "d9d774f9-4a10-45e1-8634-96b15648fd00",
     "presetName": "PVME Preset: Melee-Magic Hybrid Raksha"
   },
@@ -5130,5 +5126,9 @@
   {
     "presetId": "d30wHQL8K1SiE1akKCmS",
     "presetName": "BIS Elites (No Sentinel) w/ Skips"
+  },
+  {
+    "presetId": "b1ea7f6f-9c9c-4408-94f9-7ae7231ae895",
+    "presetName": "PVME Preset: Melee-Ranged Hybrid Raksha"
   }
 ]
