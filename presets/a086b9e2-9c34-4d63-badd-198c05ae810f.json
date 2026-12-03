@@ -250,6 +250,11 @@
       "slotType": "inventory",
       "slotIndex": 20,
       "description": ""
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 16,
+      "description": "Give a 12.5% chance per hit to poison a Double Agent in combat"
     }
   ],
   "familiar": {
@@ -290,5 +295,6 @@
     {
       "id": ""
     }
-  ]
+  ],
+  "embedSequence": 1796303737239
 }
