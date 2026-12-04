@@ -1,0 +1,230 @@
+{
+  "presetName": "uo amascut",
+  "presetNotes": "",
+  "equipmentSlots": [
+    {
+      "id": "edracocoif"
+    },
+    {
+      "id": "igneouskalzuk"
+    },
+    {
+      "id": "eofpink"
+    },
+    {
+      "id": "bolg"
+    },
+    {
+      "id": "edracolichhauberk"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "edracochaps"
+    },
+    {
+      "id": "edracolichvambs"
+    },
+    {
+      "id": "edracoboots"
+    },
+    {
+      "id": "reaverring"
+    },
+    {
+      "id": "pernixsquiverblack"
+    },
+    {
+      "id": "scriptureofful"
+    }
+  ],
+  "inventorySlots": [
+    {
+      "id": "consecratedkeris"
+    },
+    {
+      "id": "lengoh"
+    },
+    {
+      "id": "blessedflask"
+    },
+    {
+      "id": "adrenrenewal"
+    },
+    {
+      "id": "eof"
+    },
+    {
+      "id": "eofpurple"
+    },
+    {
+      "id": "graspingpouchblue"
+    },
+    {
+      "id": "vestmentsofhavochood"
+    },
+    {
+      "id": "ezk"
+    },
+    {
+      "id": "powerburstofacceleration"
+    },
+    {
+      "id": "vulnbombs"
+    },
+    {
+      "id": "eofyellow"
+    },
+    {
+      "id": "eofred"
+    },
+    {
+      "id": "graspingpouchpink"
+    },
+    {
+      "id": "vestmentsofhavoctop"
+    },
+    {
+      "id": "vestmentsofhavocboots"
+    },
+    {
+      "id": "dba"
+    },
+    {
+      "id": "blueblubber"
+    },
+    {
+      "id": "blueblubber"
+    },
+    {
+      "id": "blueblubber"
+    },
+    {
+      "id": "graspingpouchblack"
+    },
+    {
+      "id": "vestmentsofhavocbottom"
+    },
+    {
+      "id": "glovesofpassage"
+    },
+    {
+      "id": "supersara"
+    },
+    {
+      "id": "supersara"
+    },
+    {
+      "id": "supersara"
+    },
+    {
+      "id": "blueblubber"
+    },
+    {
+      "id": "devourersnexus"
+    }
+  ],
+  "breakdown": [
+    {
+      "slotType": "equipment",
+      "slotIndex": 2,
+      "description": "dbow"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 7,
+      "description": "Enhanced"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 6,
+      "description": ""
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 4,
+      "description": "Gloomfire"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 24,
+      "description": "Blackstone Arrows"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 25,
+      "description": "Ful arrows"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 13,
+      "description": "Death | Earth | Law | Cosmic"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 20,
+      "description": "Soul | Astral | Blood | Body"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 12,
+      "description": "Mercy (dagger)"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 5,
+      "description": "malachi"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 11,
+      "description": "decimation"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 23,
+      "description": ""
+    }
+  ],
+  "familiar": {
+    "id": "hellhoundpouch"
+  },
+  "relics": [
+    {
+      "id": "conservationofenergy"
+    },
+    {
+      "id": "deathward"
+    },
+    {
+      "id": "fontoflife"
+    }
+  ],
+  "prayers": [
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "aspect": {
+    "id": "vampyrismaspect"
+  },
+  "ammoSpells": [
+    {
+      "id": "fularrow"
+    },
+    {
+      "id": "deathsporearrows"
+    },
+    {
+      "id": ""
+    }
+  ],
+  "embedSequence": 1796396880066
+}
