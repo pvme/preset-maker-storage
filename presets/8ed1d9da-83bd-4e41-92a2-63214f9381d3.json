@@ -1,0 +1,215 @@
+{
+  "presetName": "GBK 100",
+  "presetNotes": "<div>P1: vampyre slayer + vuln bomb\n</div><div>P3: Click tumours </div><div>Heart: Only vuln bomb<br />P4: vampyre slayer + vuln bomb, use the chance to dive into a decent position<br />it *should* phase just after cross cut starts which should null the damage</div><div>P5: special action when they spec if high stacks</div>",
+  "equipmentSlots": [
+    {
+      "id": "jawsoftheabyss"
+    },
+    {
+      "id": "igneouskalket"
+    },
+    {
+      "id": "amhej"
+    },
+    {
+      "id": "havensilverlongsword2"
+    },
+    {
+      "id": "vestmentsofhavoctop"
+    },
+    {
+      "id": "lengoh"
+    },
+    {
+      "id": "vestmentsofhavocbottom"
+    },
+    {
+      "id": "glovesofpassage"
+    },
+    {
+      "id": "vestmentsofhavocboots"
+    },
+    {
+      "id": "championring"
+    },
+    {
+      "id": "nodonspikeharness"
+    },
+    {
+      "id": "vampscrim"
+    }
+  ],
+  "inventorySlots": [
+    {
+      "id": "ripperpouch"
+    },
+    {
+      "id": "vulnbomb"
+    },
+    {
+      "id": "attunedportentofrestorationx"
+    },
+    {
+      "id": "attunedportentofrestorationx"
+    },
+    {
+      "id": "powerburstofvitality"
+    },
+    {
+      "id": "regaugenhancedexcalibur"
+    },
+    {
+      "id": "attunedportentofrestorationx"
+    },
+    {
+      "id": "attunedportentofrestorationx"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "attunedportentofrestorationx"
+    },
+    {
+      "id": "attunedportentofrestorationx"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "luckpotion"
+    },
+    {
+      "id": "deathwardennexus"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "powderofpenance"
+    },
+    {
+      "id": "poison1"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "breakdown": [
+    {
+      "slotType": "equipment",
+      "slotIndex": 1,
+      "description": "120 Str/Def/Atk"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 4,
+      "description": "Equil4 / Crackling 4 + Relentless 3"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 5,
+      "description": "P6/U3"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 6,
+      "description": "ED4/CS4"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 7,
+      "description": "Enhanced w/ enchantment"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 10,
+      "description": "Primal abyssal spikes"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 9,
+      "description": "Only there for the damage bonus, retribution/rod/lotd work fine too"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 19,
+      "description": "Not needed, but can be helpful with the tumours if you leave them on low hp by accident."
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 22,
+      "description": "back up food"
+    }
+  ],
+  "familiar": {
+    "id": "ripperpouch"
+  },
+  "relics": [
+    {
+      "id": "conservationofenergy"
+    },
+    {
+      "id": "persistentrage"
+    },
+    {
+      "id": "furyofthesmall"
+    }
+  ],
+  "prayers": [
+    {
+      "id": "deflectmage"
+    },
+    {
+      "id": "malevolence"
+    },
+    {
+      "id": ""
+    }
+  ],
+  "aspect": {
+    "id": "darkness"
+  },
+  "ammoSpells": [
+    {
+      "id": "primalabyssalarmourspikes"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "embedSequence": 1796627215270
+}
