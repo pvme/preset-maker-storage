@@ -62,7 +62,7 @@
       "id": "adrenrenewal"
     },
     {
-      "id": "pernixsquiverblack"
+      "id": "pernixsquiverred"
     },
     {
       "id": "eof"
@@ -145,6 +145,21 @@
       "slotType": "equipment",
       "slotIndex": 2,
       "description": "Annihilation"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 8,
+      "description": "Decimation"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 7,
+      "description": "Ful Arrows"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 16,
+      "description": "Deathspore Arrows"
     }
   ],
   "familiar": {
@@ -186,5 +201,5 @@
       "id": ""
     }
   ],
-  "embedSequence": 1796610242403
+  "embedSequence": 1796610350353
 }
