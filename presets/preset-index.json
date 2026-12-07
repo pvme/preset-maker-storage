@@ -3028,10 +3028,6 @@
     "presetName": "Scav Skeles Magic"
   },
   {
-    "presetId": "f010e217-4314-40c4-9266-26d6e307e1fd",
-    "presetName": "Melee/Range Solo Solak"
-  },
-  {
     "presetId": "dd152f92-c15b-48ea-96b9-670b736bf04c",
     "presetName": "Solak - Duo"
   },
@@ -5154,5 +5150,9 @@
   {
     "presetId": "b3aea26d-4f6a-4c0e-b448-81d0047053d9",
     "presetName": "Ghrazi Blood Knights 100% Low Effort Melee"
+  },
+  {
+    "presetId": "f010e217-4314-40c4-9266-26d6e307e1fd",
+    "presetName": "Melee/Range Solo Solak"
   }
 ]
