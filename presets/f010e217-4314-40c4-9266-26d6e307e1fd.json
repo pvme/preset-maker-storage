@@ -50,7 +50,7 @@
       "id": "eofpink"
     },
     {
-      "id": "amhej"
+      "id": "eof"
     },
     {
       "id": "ezk"
@@ -65,10 +65,10 @@
       "id": "pernixsquiverred"
     },
     {
-      "id": "eof"
+      "id": "stalkerring"
     },
     {
-      "id": "stalkerring"
+      "id": "amhej"
     },
     {
       "id": "edracolichhauberk"
@@ -83,13 +83,13 @@
       "id": "spiritualprayer"
     },
     {
-      "id": "lengmh"
+      "id": "pernixsquiver"
     },
     {
       "id": "bolg"
     },
     {
-      "id": "pernixsquiver"
+      "id": "lengmh"
     },
     {
       "id": "edracocoif"
@@ -148,7 +148,7 @@
     },
     {
       "slotType": "inventory",
-      "slotIndex": 8,
+      "slotIndex": 3,
       "description": "Decimation"
     },
     {
@@ -158,7 +158,7 @@
     },
     {
       "slotType": "inventory",
-      "slotIndex": 16,
+      "slotIndex": 14,
       "description": "Deathspore Arrows"
     }
   ],
@@ -201,5 +201,5 @@
       "id": ""
     }
   ],
-  "embedSequence": 1796610525255
+  "embedSequence": 1796610550883
 }
