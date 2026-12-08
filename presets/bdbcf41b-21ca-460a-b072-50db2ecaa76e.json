@@ -1,0 +1,265 @@
+{
+  "presetName": "Solo 100% GBK Melee - Ranged",
+  "presetNotes": "",
+  "equipmentSlots": [
+    {
+      "id": "vestmentsofhavochood"
+    },
+    {
+      "id": "igneouskalzuk"
+    },
+    {
+      "id": "amhej"
+    },
+    {
+      "id": "dragonscimitar"
+    },
+    {
+      "id": "vestmentsofhavoctop"
+    },
+    {
+      "id": "lengoh"
+    },
+    {
+      "id": "vestmentsofhavocbottom"
+    },
+    {
+      "id": "glovesofpassage"
+    },
+    {
+      "id": "vestmentsofhavocboots"
+    },
+    {
+      "id": "reaverring"
+    },
+    {
+      "id": "pernixsquiver"
+    },
+    {
+      "id": "scriptureofful"
+    }
+  ],
+  "inventorySlots": [
+    {
+      "id": "eofpinkor"
+    },
+    {
+      "id": "eofblue"
+    },
+    {
+      "id": "eoforgreen"
+    },
+    {
+      "id": "eoforred"
+    },
+    {
+      "id": "eoforyellow"
+    },
+    {
+      "id": "dba"
+    },
+    {
+      "id": "brew"
+    },
+    {
+      "id": "pernixsquiverred"
+    },
+    {
+      "id": "edracocoif"
+    },
+    {
+      "id": "bolg"
+    },
+    {
+      "id": "havensilverlongsword2"
+    },
+    {
+      "id": "ezk"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "edracolichvambs"
+    },
+    {
+      "id": "edracolichhauberk"
+    },
+    {
+      "id": "stalkerring"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "sailfish"
+    },
+    {
+      "id": "edracoboots"
+    },
+    {
+      "id": "edracochaps"
+    },
+    {
+      "id": "regaugenhancedexcalibur"
+    },
+    {
+      "id": "vulnbombs"
+    },
+    {
+      "id": "zemouregalsnexus"
+    },
+    {
+      "id": "blessedflask"
+    },
+    {
+      "id": "adrenrenewal"
+    }
+  ],
+  "breakdown": [
+    {
+      "slotType": "inventory",
+      "slotIndex": 0,
+      "description": "Gloomfire Bow"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 7,
+      "description": "Enchanced"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 4,
+      "description": "Relentless 5 Crackling 4 / Biting 4 Mobile"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 0,
+      "description": ""
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 6,
+      "description": "Devoted 4 Impatient 4 / Ultimatums 4 Energising 2"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 5,
+      "description": "Aftershock 4 Eruptive 2"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 10,
+      "description": "Deathspore Arrows"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 7,
+      "description": "Wen Arrows"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 4,
+      "description": "Varanus's Mercy"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 3,
+      "description": "Malachi's Tooth"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 2,
+      "description": "ECB"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 1,
+      "description": "Saradomin Bow"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 9,
+      "description": "Precise 6 Caroming 1 / Aftershock 4 Eruptive 2"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 10,
+      "description": ""
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 11,
+      "description": "Precise 6 Ruthless 1 / Aftershock 4 Eruptive 2"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 15,
+      "description": "Relentless 5 Crackling 4 / Biting 4 Mobile"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 16,
+      "description": ""
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 22,
+      "description": "Devoted 4 Impatient 4 / Ultimatums 4 Energising 2"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 25,
+      "description": "Runes for Bone Shield / Darkness"
+    }
+  ],
+  "familiar": {
+    "id": "kalgpouch"
+  },
+  "relics": [
+    {
+      "id": "conservationofenergy"
+    },
+    {
+      "id": "berserkersfury"
+    },
+    {
+      "id": "fontoflife"
+    }
+  ],
+  "prayers": [
+    {
+      "id": "malevolence"
+    },
+    {
+      "id": "desolation"
+    },
+    {
+      "id": "soulsplit"
+    }
+  ],
+  "aspect": {
+    "id": "darkness"
+  },
+  "ammoSpells": [
+    {
+      "id": "deathsporearrows"
+    },
+    {
+      "id": "wenarrows"
+    },
+    {
+      "id": ""
+    }
+  ],
+  "embedSequence": 1796751265205
+}

@@ -5158,5 +5158,9 @@
   {
     "presetId": "8ed1d9da-83bd-4e41-92a2-63214f9381d3",
     "presetName": "GBK 100"
+  },
+  {
+    "presetId": "bdbcf41b-21ca-460a-b072-50db2ecaa76e",
+    "presetName": "Solo 100% GBK Melee - Ranged"
   }
 ]
