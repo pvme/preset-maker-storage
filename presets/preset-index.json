@@ -5166,5 +5166,9 @@
   {
     "presetId": "d48d9706-1593-4520-9db5-98d767de339a",
     "presetName": "temp"
+  },
+  {
+    "presetId": "76c7735a-3964-4381-9d1f-3e816cd53f64",
+    "presetName": "Ranged - T95/100"
   }
 ]
