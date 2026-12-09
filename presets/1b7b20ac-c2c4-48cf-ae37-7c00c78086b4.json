@@ -1,6 +1,94 @@
 {
   "presetName": "Ranged - T95/100",
-  "presetNotes": "Replace Weapon poison +++ <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/689525476158472288.png?v=1\" /> and <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/648976643687317532.webp?v=1\" /> with food if using at the bank.",
+  "presetNotes": "Poison used at Hub.<div>Overload Salve used at Cauldron.</div>",
+  "inventorySlots": [
+    {
+      "id": "vulnbombs"
+    },
+    {
+      "id": "sticky"
+    },
+    {
+      "id": "renewal4"
+    },
+    {
+      "id": "enhancedexcalibur"
+    },
+    {
+      "id": "vitality4"
+    },
+    {
+      "id": "omniguard"
+    },
+    {
+      "id": "soulboundlantern"
+    },
+    {
+      "id": "spiritual"
+    },
+    {
+      "id": "dummy"
+    },
+    {
+      "id": "rod"
+    },
+    {
+      "id": "pernixsquiverred"
+    },
+    {
+      "id": "eoforblue",
+      "eof_spec": "Seren godbow"
+    },
+    {
+      "id": "eoforgreen",
+      "eof_spec": "Gloomfire bow"
+    },
+    {
+      "id": "graspingpouchblack"
+    },
+    {
+      "id": "sireniclegs"
+    },
+    {
+      "id": "blueblubber"
+    },
+    {
+      "id": "blueblubber"
+    },
+    {
+      "id": "blueblubber"
+    },
+    {
+      "id": "blueblubber"
+    },
+    {
+      "id": "blueblubber"
+    },
+    {
+      "id": "supergrest"
+    },
+    {
+      "id": "zemouregalsnexus"
+    },
+    {
+      "id": "sailfishsoup"
+    },
+    {
+      "id": "sailfishsoup"
+    },
+    {
+      "id": "sailfishsoup"
+    },
+    {
+      "id": "sailfishsoup"
+    },
+    {
+      "id": "supergrest"
+    },
+    {
+      "id": "supergrest"
+    }
+  ],
   "equipmentSlots": [
     {
       "id": "edracocoif"
@@ -33,170 +121,12 @@
       "id": "stalkerring"
     },
     {
-      "id": "pernixsquiverblue"
+      "id": "pernixsquiver"
     },
     {
       "id": "scriptureofful"
     }
   ],
-  "inventorySlots": [
-    {
-      "id": "vulnbombs"
-    },
-    {
-      "id": "sticky"
-    },
-    {
-      "id": "renewal4"
-    },
-    {
-      "id": "poison1"
-    },
-    {
-      "id": "vitality4"
-    },
-    {
-      "id": "omniguard"
-    },
-    {
-      "id": "soulboundlantern"
-    },
-    {
-      "id": "rod"
-    },
-    {
-      "id": "edracochaps"
-    },
-    {
-      "id": "pernixsquiverred"
-    },
-    {
-      "id": "pernixsquiveryellow"
-    },
-    {
-      "id": "eoforblue",
-      "eof_spec": "Seren godbow"
-    },
-    {
-      "id": "eoforgreen",
-      "eof_spec": "Gloomfire bow"
-    },
-    {
-      "id": "supergrest"
-    },
-    {
-      "id": "enhancedexcalibur"
-    },
-    {
-      "id": "graspingpouchblack"
-    },
-    {
-      "id": "blueblubber"
-    },
-    {
-      "id": "sailfishsoup"
-    },
-    {
-      "id": "sailfishsoup"
-    },
-    {
-      "id": "sailfishsoup"
-    },
-    {
-      "id": "supergrest"
-    },
-    {
-      "id": "zemouregalsnexus"
-    },
-    {
-      "id": "spiritual"
-    },
-    {
-      "id": "elderovlsalve"
-    },
-    {
-      "id": "blueblubber"
-    },
-    {
-      "id": "blueblubber"
-    },
-    {
-      "id": "blueblubber"
-    },
-    {
-      "id": "supergrest"
-    }
-  ],
-  "breakdown": [
-    {
-      "slotType": "inventory",
-      "slotIndex": 9,
-      "description": "Ful Arrows"
-    },
-    {
-      "slotType": "inventory",
-      "slotIndex": 10,
-      "description": "Ammo: ;jasdragonbanearrow; ;deathsporearrows;\nDeathspore Arrows"
-    },
-    {
-      "slotType": "inventory",
-      "slotIndex": 15,
-      "description": "Cosmic | Astral | Blood | Body (for disruption shield p1)"
-    },
-    {
-      "slotType": "inventory",
-      "slotIndex": 8,
-      "description": "Clear Headed 2+"
-    },
-    {
-      "slotType": "inventory",
-      "slotIndex": 6,
-      "description": "<br />"
-    },
-    {
-      "slotType": "equipment",
-      "slotIndex": 3,
-      "description": "<br />"
-    },
-    {
-      "slotType": "equipment",
-      "slotIndex": 10,
-      "description": "Ammo: ;blackstonearrow; ;deathsporearrows;<br />Wen arrows"
-    },
-    {
-      "slotType": "equipment",
-      "slotIndex": 2,
-      "description": "Eldritch Crossbow Special Attack"
-    },
-    {
-      "slotType": "inventory",
-      "slotIndex": 13,
-      "description": "<br />"
-    },
-    {
-      "slotType": "equipment",
-      "slotIndex": 4,
-      "description": "Biting 4 + Enhanced Devoted 4"
-    },
-    {
-      "slotType": "equipment",
-      "slotIndex": 6,
-      "description": "Devoted 4 + Impatient 4 and Turtling 4 + Ultimatum 4"
-    },
-    {
-      "slotType": "inventory",
-      "slotIndex": 11,
-      "description": ""
-    },
-    {
-      "slotType": "inventory",
-      "slotIndex": 12,
-      "description": "Gloomfire Bow"
-    }
-  ],
-  "familiar": {
-    "id": "ripperpouch"
-  },
   "relics": [
     {
       "id": "conservationofenergy"
@@ -224,13 +154,118 @@
   },
   "ammoSpells": [
     {
-      "id": "pernixsquiverblue"
+      "id": "fularrow"
     },
     {
-      "id": "pernixsquiverred"
+      "id": "wenarrows"
     },
     {
-      "id": "pernixsquiveryellow"
+      "id": "deathsporearrows"
+    }
+  ],
+  "familiar": {
+    "id": "ripperpouch"
+  },
+  "breakdown": [
+    {
+      "slotType": "inventory",
+      "slotIndex": 10,
+      "description": "Ful :fularrow:Deathspore :deathsporearrows:"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 15,
+      "description": ""
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 13,
+      "description": "Ammo: ;bloodrune; ;astralrune; ;bodyrune; ;soulrune;<div>Runes for Disruption Shield on Phase 1 :disrupt:</div>"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 23,
+      "description": "<br />"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 6,
+      "description": "<br />"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 3,
+      "description": "<br />"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 10,
+      "description": "Wen :wenarrows:Black Stone :blackstonearrow:"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 2,
+      "description": "Eldritch Crossbow :ecb:"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 20,
+      "description": "<br />"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 4,
+      "description": "Biting 4 :biting4:"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 6,
+      "description": "Devoted 4 :devoted4: + Impatient 4  :impatient4: and Turtling 4 :turtling4: and Ultimatums 4 :ultimatums4:"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 11,
+      "description": "Seren Godbow :sgb:"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 12,
+      "description": "Gloomfire Bow :gloomfirebow:"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 14,
+      "description": "<div>Clear Headed 4 :ch4:</div>"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 11,
+      "description": ""
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 8,
+      "description": "For phase 1 start."
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 9,
+      "description": "For phase 5 brute force."
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 4,
+      "description": ""
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 7,
+      "description": "Great benefit on Phase 3 and 4."
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 7,
+      "description": ""
     }
   ]
 }
