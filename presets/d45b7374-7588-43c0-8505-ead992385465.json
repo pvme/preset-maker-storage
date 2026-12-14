@@ -1,0 +1,220 @@
+{
+  "presetName": "Low Effort Pthentraken(60 KPH)",
+  "presetNotes": "You probably don't want to upgrade anything, as killing it faster will likely result in less overall kills due to cooldown cycle. Just Surge when the blue bar empties and use Excalibur when your HP gets under 25%.",
+  "equipmentSlots": [
+    {
+      "id": "dracolichcoif"
+    },
+    {
+      "id": "igneouskalxil"
+    },
+    {
+      "id": "necklaceofsalamancy"
+    },
+    {
+      "id": "hexhunterbow"
+    },
+    {
+      "id": "dracolichhauberk"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "dracolichchaps"
+    },
+    {
+      "id": "cinderbanes"
+    },
+    {
+      "id": "insulatedboots"
+    },
+    {
+      "id": "reaverring"
+    },
+    {
+      "id": "pernixsquiver"
+    },
+    {
+      "id": "scriptureofamascut"
+    }
+  ],
+  "inventorySlots": [
+    {
+      "id": "elderovlsalve"
+    },
+    {
+      "id": "poison6"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "lantadymesticks"
+    },
+    {
+      "id": "springcleaner"
+    },
+    {
+      "id": "elderovlsalve"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "kwuarmsticks"
+    },
+    {
+      "id": "bluepouch"
+    },
+    {
+      "id": "potionreservoir2"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "pinkpouch"
+    },
+    {
+      "id": "elderovlsalve"
+    },
+    {
+      "id": "notepaperstack"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "regaugenhancedexcalibur"
+    },
+    {
+      "id": "blackpouch"
+    }
+  ],
+  "breakdown": [
+    {
+      "slotType": "equipment",
+      "slotIndex": 3,
+      "description": "P6/C1 + A4/E2"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 4,
+      "description": "B4 + C4/R3"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 6,
+      "description": "I4 + U4"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 11,
+      "description": "Turn on"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 6,
+      "description": "Can be skipped, but you can run into inv issues without it"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 5,
+      "description": "<br />"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 13,
+      "description": "You only need 1 Pouch if you only put the Runes for Penance in it."
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 22,
+      "description": "For the Dinosaur bones and Damaged hide(you miss out on over 3m GP per hour by not collecting these)"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 26,
+      "description": "You will need to use this every once in awhile."
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 19,
+      "description": "<br />"
+    }
+  ],
+  "familiar": {
+    "id": "reaverpouch"
+  },
+  "relics": [
+    {
+      "id": "conservationofenergy"
+    },
+    {
+      "id": "persistentrage"
+    },
+    {
+      "id": ""
+    }
+  ],
+  "prayers": [
+    {
+      "id": "soulsplit"
+    },
+    {
+      "id": "anguish"
+    },
+    {
+      "id": ""
+    }
+  ],
+  "aspect": {
+    "id": "penanceaspect"
+  },
+  "ammoSpells": [
+    {
+      "id": "fularrow"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "embedSequence": 1797282935161
+}
