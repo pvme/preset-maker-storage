@@ -1,0 +1,355 @@
+{
+  "presetName": "Ranged master clue preset",
+  "presetNotes": "- Be on Lunar Spellbook for Spellbook Swap\n- You can put Spirit attraction potions and extreme overload salves in an Arcane potion cauldron which allows you to multi-drink for up to 60 minutes",
+  "equipmentSlots": [
+    {
+      "id": "wickedhood"
+    },
+    {
+      "id": "globetrotterbackpack"
+    },
+    {
+      "id": "desertamulet3"
+    },
+    {
+      "id": "malachistooth"
+    },
+    {
+      "id": "globetrotterjacket"
+    },
+    {
+      "id": "malachisclaw"
+    },
+    {
+      "id": "globetrotterlegs"
+    },
+    {
+      "id": "globetrottergloves"
+    },
+    {
+      "id": "globetrotterboots"
+    },
+    {
+      "id": "nightbloodring"
+    },
+    {
+      "id": "quiver"
+    },
+    {
+      "id": "scriptureofbik"
+    }
+  ],
+  "inventorySlots": [
+    {
+      "id": "activeclue"
+    },
+    {
+      "id": "towerskipticket"
+    },
+    {
+      "id": "poison1"
+    },
+    {
+      "id": "lockboxskipticket"
+    },
+    {
+      "id": "theheartteleport"
+    },
+    {
+      "id": "cluebag"
+    },
+    {
+      "id": "passageoftheabyss(green)"
+    },
+    {
+      "id": "drakansmedallion"
+    },
+    {
+      "id": "ectophial"
+    },
+    {
+      "id": "arcjournal"
+    },
+    {
+      "id": "leelasfavour"
+    },
+    {
+      "id": "expansive_pouch"
+    },
+    {
+      "id": "accel4"
+    },
+    {
+      "id": "tokkulzo"
+    },
+    {
+      "id": "amuletofnature"
+    },
+    {
+      "id": "teleportseed"
+    },
+    {
+      "id": "zemouregalsnexus"
+    },
+    {
+      "id": "curlyroot"
+    },
+    {
+      "id": "rawwildpie"
+    },
+    {
+      "id": "magiclog"
+    },
+    {
+      "id": "elderlogs"
+    },
+    {
+      "id": "passingbracelet"
+    },
+    {
+      "id": "powerburstofacceleration"
+    },
+    {
+      "id": "decoratedcookingurn(nr)"
+    },
+    {
+      "id": "gote"
+    },
+    {
+      "id": "diskofreturning"
+    },
+    {
+      "id": "graspingpouchpurple"
+    },
+    {
+      "id": "graspingpouchyellow"
+    }
+  ],
+  "breakdown": [
+    {
+      "slotType": "inventory",
+      "slotIndex": 14,
+      "description": "<div><span>Can be bound to any Farming patch, allowing the player to teleport to it<br /><br />Bound to the Allotment patch on Harmony Island for the Brother Tranquility step</span><span> (patch condition irrelevant, can be empty, diseased, or fully grown)</span></div>\nCan also be replaced with Book o' Piracy"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 16,
+      "description": "<div>Miasma <img title=\"miasmarune\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1138808692087730206.png?v=1\" /> | Bone <img title=\"bonerune\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1138808701029982319.png?v=1\" /> | Spirit <img title=\"spiritrune\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1138808705362710680.png?v=1\" /> | Flesh <img title=\"fleshrune\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1138808695703207967.png?v=1\" /><br /></div><div><br /></div>For <span>Malignius Mortifer step in the </span>City of Um: Teleport incantation. Can be replaced with deathwarden nexus."
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 21,
+      "description": "For Philipe Carnillean step in the <span>City of Um: Reflection Pool</span><a><div><div><div></div></div></div></a>"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 24,
+      "description": "Has two separately configurable teleports that can be set to the attuned destinations of the skill portals in the Max Guild garden\n\nSet to Overgrown Living Rock Carvens &amp; Jadinko Lair, with unlimited uses"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 25,
+      "description": "For the Life Altar step."
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 26,
+      "description": "Time <img title=\"timerune\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1356369700694523954.png?v=1\" /> | Astral <img title=\"astralrune\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/536252658961481769.png?v=1\" /> | Law <img title=\"lawrune\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/536252661406760970.png?v=1\" /> | Cosmic <img title=\"cosmicrune\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/536252659615924258.png?v=1\" />"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 27,
+      "description": "Fire <img title=\"firerune\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/536252659850674186.png?v=1\" /> | Water <img title=\"waterrune\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/536252660165115905.png?v=1\" /> | Soul <img title=\"soulrune\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/536252660333019136.png?v=1\" /> | Chaos <img title=\"chaosrune\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/536252659422855188.png?v=1\" />"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 2,
+      "description": "Eldritch Crossbow <img title=\"ecb\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/615618531937222657.png?v=1\" />"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 3,
+      "description": "Precise 6 <img title=\"p6\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/712073088769982475.png?v=1\" /> Mobile <img title=\"mob\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/689501908628799488.png?v=1\" /> | Caroming 4 <img title=\"caroming4\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/791281588792590336.png?v=1\" /> Eruptive 2 <img title=\"eruptive2\" class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1214416336797564959.png?v=1\" />"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 10,
+      "description": "Ruby Bolts"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 0,
+      "description": "Has the ability to teleport to various runecrafting altars\n\n- Blood Altar -&gt; Used frequently for a master skilling step\n- Death Altar -&gt; Used frequently for a master skilling step\n\nRequires omni teletabs or regular teleport tabs stored in the Wicked Hood to be charged"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 1,
+      "description": "Can be used to skip tower puzzles"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 3,
+      "description": "Can be used to skip lockbox puzzles"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 2,
+      "description": "Give a 12.5% chance per hit to poison a Double Agent in combat"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 4,
+      "description": "Provides teleports to the Heart of Gielinor, just inside the entrance"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 1,
+      "description": "Has the ability to exchange the player's current active clue scroll for a new active clue scroll, of the same difficulty, consuming a charge"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 4,
+      "description": "Has the ability to teleport directly to the clue scroll location, consuming a charge"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 6,
+      "description": "Has the ability to automatically signal for Uri in place of performing an emote for an emote clue"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 7,
+      "description": "Provides teleports to Burgh de Rott and Darkmeyer. Congealed blood can be used on the medallion to add one teleport charge each, up to a maximum of 25,000 charges"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 6,
+      "description": "<div>- Skills necklace</div><div>- Amulet of Glory</div><div>- Combat bracelet</div><div>- Delver's Anklet</div><div>- Ring of slaying</div>"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 5,
+      "description": "<span>Any reward caskets obtained when completing a treasure trail, will automatically be stored in the clue carrier if it is worn or in the inventory</span>"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 8,
+      "description": "Provides unlimited teleports to the Ectofuntus outside of Port Phasmatys"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 7,
+      "description": "Up to 1,000 of each treasure trail teleport scroll may be stored as charges within the arm guards by using the scrolls on them"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 9,
+      "description": "<span>Provides unlimited teleports</span><span> to Nardah</span>"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 9,
+      "description": "Provides unlimited teleports to the dock at Port Sarim and provides remote access to any of the seven Arc teletabs stored within it. Arc teletabs can be purchased with chimes from the Waiko Reward Shop and stored by using them on the Arc journal, up to a maximum of 1,000 per type"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 10,
+      "description": "<span>Provides unlimited teleports to</span><span> different districts around Menaphos </span>and to the Sophanem Slayer Dungeon"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 11,
+      "description": "Teleporting with spellbook teleports (without using the abyssal link relic) has a chance to trigger a bik proc during a run"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 12,
+      "description": "Instantly resets the cooldown of Surge, Escape, Dive and Bladed Dive and reduces the cooldown of both to 1.2 seconds (2 game ticks) for 6 seconds (10 game ticks)"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 13,
+      "description": "Provides teleports to locations around TzHaar City, including the Fight Cave entrance. A fully depleted Tokkul-Zo can be recharged by paying TzHaar-Mej-Jeh or TzHaar-Mej-Ak 400,000 Tokkul, or 10 Tokkul per missing charge if only partially depleted"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 15,
+      "description": "Provides unlimited teleports to each clan district in the elven city of Prifddinas"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 17,
+      "description": "Used during a master skilling step"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 18,
+      "description": "Used during a master skilling step"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 19,
+      "description": "Used during a master skilling step"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 20,
+      "description": "Used during a master skilling step"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 23,
+      "description": "Used during a master skilling step"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 22,
+      "description": "Instantly resets the cooldown of Surge, Escape, Dive and Bladed Dive and reduces the cooldown of both to 1.2 seconds (2 game ticks) for 6 seconds (10 game ticks)"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 11,
+      "description": "Filled with Exalted essence which uses up the essence one at a time"
+    }
+  ],
+  "familiar": {
+    "id": "meerkats"
+  },
+  "relics": [
+    {
+      "id": "abyssallink"
+    },
+    {
+      "id": "persistentrage"
+    },
+    {
+      "id": "lotdrelic"
+    }
+  ],
+  "prayers": [
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "aspect": {
+    "id": ""
+  },
+  "ammoSpells": [
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "embedSequence": 1797368356557
+}
