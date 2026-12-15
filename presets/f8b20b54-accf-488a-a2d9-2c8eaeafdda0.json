@@ -180,6 +180,16 @@
       "slotType": "inventory",
       "slotIndex": 17,
       "description": "<span>Deathspore arrows</span> | Ful arrows"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 0,
+      "description": "Eldritch Crossbow"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 1,
+      "description": "Seren Godbow"
     }
   ],
   "familiar": {
@@ -221,5 +231,5 @@
       "id": ""
     }
   ],
-  "embedSequence": 1797355212984
+  "embedSequence": 1797355416875
 }
