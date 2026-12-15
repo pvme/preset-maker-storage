@@ -47,7 +47,7 @@
       "id": "eofred"
     },
     {
-      "id": ""
+      "id": "eofor"
     },
     {
       "id": "replen"
@@ -180,6 +180,21 @@
       "slotType": "inventory",
       "slotIndex": 15,
       "description": ""
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 2,
+      "description": "Granite Maul"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 9,
+      "description": "Malachai's Tooth"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 7,
+      "description": "ECB"
     }
   ],
   "familiar": {
@@ -221,5 +236,5 @@
       "id": ""
     }
   ],
-  "embedSequence": 1797347929306
+  "embedSequence": 1797348059711
 }
