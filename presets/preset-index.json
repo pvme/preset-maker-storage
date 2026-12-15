@@ -5178,5 +5178,9 @@
   {
     "presetId": "5c485c72-b4e1-4167-ae6d-c24d8f1988da",
     "presetName": "Melee-Ranged Hybrid Kerapac"
+  },
+  {
+    "presetId": "b9e1d722-c150-4f12-bac0-305fe892451c",
+    "presetName": "BoLG Ranged Nex"
   }
 ]
