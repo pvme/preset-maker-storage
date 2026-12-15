@@ -198,7 +198,7 @@
     }
   ],
   "familiar": {
-    "id": "kalgdemon"
+    "id": "ripperpouch"
   },
   "relics": [
     {
@@ -213,28 +213,28 @@
   ],
   "prayers": [
     {
-      "id": ""
+      "id": "desolation"
     },
     {
-      "id": ""
+      "id": "malevolence"
     },
     {
       "id": ""
     }
   ],
   "aspect": {
-    "id": ""
+    "id": "vampyrismaspect"
   },
   "ammoSpells": [
     {
-      "id": ""
+      "id": "fularrow"
     },
     {
-      "id": ""
+      "id": "deathsporearrows"
     },
     {
       "id": ""
     }
   ],
-  "embedSequence": 1797348125841
+  "embedSequence": 1797348182710
 }
