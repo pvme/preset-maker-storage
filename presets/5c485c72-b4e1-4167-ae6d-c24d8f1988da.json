@@ -33,10 +33,7 @@
       "id": "reaverring"
     },
     {
-      "id": "pernixquiver"
-    },
-    {
-      "id": ""
+      "id": "pernixsquiver"
     },
     {
       "id": "scriptureofful"
@@ -71,7 +68,7 @@
       "id": "eofgreen"
     },
     {
-      "id": "eofyellowunorn"
+      "id": "eofyellow"
     },
     {
       "id": "edracolichhauberk"
@@ -95,7 +92,7 @@
       "id": "bolg"
     },
     {
-      "id": "edracolichvambs"
+      "id": "nightmaregauntlets"
     },
     {
       "id": "edracoboots"
@@ -185,26 +182,44 @@
       "description": ""
     }
   ],
-  "relics": {
-    "primaryRelics": [
-      {
-        "id": "conservationofenergy"
-      },
-      {
-        "id": "berserkersfury"
-      },
-      {
-        "id": "fontoflife"
-      }
-    ],
-    "alternativeRelics": []
+  "familiar": {
+    "id": "kalgdemon"
   },
-  "familiars": {
-    "primaryFamiliars": [
-      {
-        "id": "kalgdemon"
-      }
-    ],
-    "alternativeFamiliars": []
-  }
+  "relics": [
+    {
+      "id": "conservationofenergy"
+    },
+    {
+      "id": "berserkersfury"
+    },
+    {
+      "id": "fontoflife"
+    }
+  ],
+  "prayers": [
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "aspect": {
+    "id": ""
+  },
+  "ammoSpells": [
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "embedSequence": 1797347864725
 }
