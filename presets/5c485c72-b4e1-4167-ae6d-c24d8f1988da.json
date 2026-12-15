@@ -56,10 +56,10 @@
       "id": "poison1"
     },
     {
-      "id": "spiritualprayer"
+      "id": "elderovlsalve"
     },
     {
-      "id": "elderovlsalve"
+      "id": "blueblubber"
     },
     {
       "id": "eofpink"
@@ -80,7 +80,7 @@
       "id": "rod"
     },
     {
-      "id": ""
+      "id": "blueblubber"
     },
     {
       "id": "stalkerring"
@@ -101,7 +101,7 @@
       "id": "edracochaps"
     },
     {
-      "id": ""
+      "id": "blueblubber"
     },
     {
       "id": "dba"
@@ -173,7 +173,7 @@
     },
     {
       "slotType": "inventory",
-      "slotIndex": 5,
+      "slotIndex": 6,
       "description": "<span>Deathspore arrow | </span><span>Ful arrow</span>"
     },
     {
@@ -236,5 +236,5 @@
       "id": ""
     }
   ],
-  "embedSequence": 1797348059711
+  "embedSequence": 1797348125841
 }
