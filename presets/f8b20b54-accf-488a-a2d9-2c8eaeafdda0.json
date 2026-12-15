@@ -36,9 +36,6 @@
       "id": "nodonspikeharness"
     },
     {
-      "id": ""
-    },
-    {
       "id": "scriptureofful"
     }
   ],
@@ -59,7 +56,7 @@
       "id": "renewal4"
     },
     {
-      "id": "spiritual"
+      "id": "blackstonearrow"
     },
     {
       "id": "vulnbombs"
@@ -71,13 +68,13 @@
       "id": "eofred"
     },
     {
-      "id": "edracobody"
+      "id": "edracolichhauberk"
     },
     {
       "id": "edracochaps"
     },
     {
-      "id": "edracogloves"
+      "id": "edracolichvambs"
     },
     {
       "id": "edracoboots"
@@ -95,7 +92,7 @@
       "id": "bolg"
     },
     {
-      "id": "pernixquiver"
+      "id": "pernixsquiver"
     },
     {
       "id": "grest"
@@ -132,7 +129,7 @@
     {
       "slotType": "inventory",
       "slotIndex": 7,
-      "description": "Dark bow"
+      "description": "Malachi's Tooth"
     },
     {
       "slotType": "inventory",
@@ -185,46 +182,44 @@
       "description": "<span>Deathspore arrows</span> | Ful arrows"
     }
   ],
-  "relics": {
-    "primaryRelics": [
-      {
-        "id": "conservationofenergy"
-      },
-      {
-        "id": "berserkersfury"
-      },
-      {
-        "id": ""
-      }
-    ],
-    "alternativeRelics": [
-      {
-        "id": ""
-      },
-      {
-        "id": ""
-      },
-      {
-        "id": ""
-      }
-    ]
+  "familiar": {
+    "id": "ripperpouch"
   },
-  "familiars": {
-    "primaryFamiliars": [
-      {
-        "id": "ripperpouch"
-      }
-    ],
-    "alternativeFamiliars": [
-      {
-        "id": ""
-      },
-      {
-        "id": ""
-      },
-      {
-        "id": ""
-      }
-    ]
-  }
+  "relics": [
+    {
+      "id": "conservationofenergy"
+    },
+    {
+      "id": "berserkersfury"
+    },
+    {
+      "id": ""
+    }
+  ],
+  "prayers": [
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "aspect": {
+    "id": ""
+  },
+  "ammoSpells": [
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "embedSequence": 1797355212984
 }

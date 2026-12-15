@@ -2140,10 +2140,6 @@
     "presetName": "Melee-Ranged HM Sanctum"
   },
   {
-    "presetId": "f8b20b54-accf-488a-a2d9-2c8eaeafdda0",
-    "presetName": "Melee-Ranged HM Sanctum"
-  },
-  {
     "presetId": "706a7e2e-1030-46c9-8312-a61107d8c93f",
     "presetName": "arch glacor melee/mage norm prayers"
   },
@@ -5190,5 +5186,9 @@
   {
     "presetId": "04e135c3-7417-423a-bc8f-53aa83472a0f",
     "presetName": "BoLG Ranged Nex"
+  },
+  {
+    "presetId": "f8b20b54-accf-488a-a2d9-2c8eaeafdda0",
+    "presetName": "Melee-Ranged HM Sanctum"
   }
 ]
