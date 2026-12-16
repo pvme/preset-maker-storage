@@ -1,6 +1,6 @@
 {
   "presetName": "Scav Skeles Magic",
-  "presetNotes": "Pray <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1344313901189431296.png?v=1\" /><br /><br />Autocast <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/856635090745950258.png?v=1\" /> or <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/543465115870035999.png?v=1\" /> if <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/864235608237801473.png?v=1\" />\n\nSeasinger's equipment <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/556583076050763776.png?v=1\" /> is optional, 4 piece is used for ports resource crates.\n\n;scrimshawofaggression; increases kph, but can impact profit if not using 4 piece ;seasingershood;",
+  "presetNotes": "Pray <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1344313901189431296.png?v=1\" /><br /><br />Autocast <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1582674426376486962.png?v=1\" /> or <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1582674375881003039.png?v=1\" /> if <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1582686921551773756.png?v=1\" />\n\nSeasinger's equipment <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/556583076050763776.png?v=1\" /> is optional, 4 piece is used for ports resource crates.\n\n;scrimshawofaggression; increases kph, but can impact profit if not using 4 piece ;seasingershood;",
   "equipmentSlots": [
     {
       "id": "supseasingerhood"

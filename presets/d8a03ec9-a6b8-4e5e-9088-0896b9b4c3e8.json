@@ -1,6 +1,6 @@
 {
   "presetName": "Vyres AFK Melee",
-  "presetNotes": "<div>Vestments can be replaced with any melee power armour at the cost kph.</div><div><br />If you don't have Ring of Vitur, you can bring House Drakan outfit to fix the spawns then setup without banking.<br /><br />Make sure the Tier 2 <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/690136117273821280.png\" /> No Fear perk is active in ROoT.</div><div><br /></div><div><img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/921410226484301925.png?v=1\" /> uses <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/841409588954923049.png?v=1\" /> with auto fire rate set to 1.</div>",
+  "presetNotes": "<div>Vestments can be replaced with any melee power armour at the cost kph.</div><div><br />If you don't have Ring of Vitur, you can bring House Drakan outfit to fix the spawns then setup without banking.<br /><br />Make sure the Tier 2 <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1582679211615981641.png\" /> No Fear perk is active in ROoT.</div><div><br /></div><div><img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1582676127888048300.png?v=1\" /> uses <img class=\"disc-emoji\" src=\"https://cdn.discordapp.com/emojis/1582676131889418240.png?v=1\" /> with auto fire rate set to 1.</div>",
   "equipmentSlots": [
     {
       "id": "vestmentsofhavochood"
