@@ -1,0 +1,245 @@
+{
+  "presetName": "Melee Rago Normal Mode",
+  "presetNotes": "Can bank overload if using cauldron\nCan camp lunar Spellbook when solo\nUse Darkness when basing otherwise use vamp or penance when bombing\n(bring less dummies when duo)",
+  "equipmentSlots": [
+    {
+      "id": "vestmentsofhavochood"
+    },
+    {
+      "id": "igneouskalzuk"
+    },
+    {
+      "id": "amhej"
+    },
+    {
+      "id": "bolg"
+    },
+    {
+      "id": "vestmentsofhavoctop"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "vestmentsofhavocbottom"
+    },
+    {
+      "id": "glovesofpassage"
+    },
+    {
+      "id": "vestmentsofhavocboots"
+    },
+    {
+      "id": "reaverring"
+    },
+    {
+      "id": "blackstonearrow"
+    },
+    {
+      "id": "grim"
+    }
+  ],
+  "inventorySlots": [
+    {
+      "id": "elderovlsalve"
+    },
+    {
+      "id": "adrenrenewal"
+    },
+    {
+      "id": "blessedflask"
+    },
+    {
+      "id": "powerburstofvitality"
+    },
+    {
+      "id": "dragonscimitar"
+    },
+    {
+      "id": "lengmh"
+    },
+    {
+      "id": "lengoh"
+    },
+    {
+      "id": "ezk"
+    },
+    {
+      "id": "supergrest"
+    },
+    {
+      "id": "supergrest"
+    },
+    {
+      "id": "supergrest"
+    },
+    {
+      "id": "blueblubber"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "blueblubber"
+    },
+    {
+      "id": "blueblubber"
+    },
+    {
+      "id": "blueblubber"
+    },
+    {
+      "id": "powerburstofacceleration"
+    },
+    {
+      "id": "eof"
+    },
+    {
+      "id": "zemouregalsnexus"
+    },
+    {
+      "id": "enhancedexcalibur"
+    },
+    {
+      "id": "numbingroot"
+    },
+    {
+      "id": "graspingpouchblue"
+    },
+    {
+      "id": "graspingpouchred"
+    },
+    {
+      "id": "graspingpouch"
+    },
+    {
+      "id": "dummy"
+    },
+    {
+      "id": "dummy"
+    },
+    {
+      "id": "dummy"
+    },
+    {
+      "id": "dummy"
+    }
+  ],
+  "breakdown": [
+    {
+      "slotType": "equipment",
+      "slotIndex": 3,
+      "description": "To apply bsa same tick when jumping"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 4,
+      "description": "for bring him down (p2) and end of p4"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 16,
+      "description": "For quicker climb"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 17,
+      "description": "Mercy/Dclaw"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 18,
+      "description": "Standard necro runes"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 19,
+      "description": ""
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 20,
+      "description": "If failed clearing bleeds"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 21,
+      "description": "Fire, Law, Water, Death"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 22,
+      "description": "Astral, Blood, Soul, Mind"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 23,
+      "description": "Cosmic, Air, Earth, Chaos"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 24,
+      "description": "End of p2"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 25,
+      "description": "Start of p3"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 26,
+      "description": "End of p4"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 27,
+      "description": "Start of p5"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 10,
+      "description": "Apply bsa same tick when jump"
+    }
+  ],
+  "familiar": {
+    "id": "kalgpouch"
+  },
+  "relics": [
+    {
+      "id": "berserkersfury"
+    },
+    {
+      "id": "conservationofenergy"
+    },
+    {
+      "id": ""
+    }
+  ],
+  "prayers": [
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "aspect": {
+    "id": "darkness"
+  },
+  "ammoSpells": [
+    {
+      "id": "blackstonearrow"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "embedSequence": 1797608649271
+}

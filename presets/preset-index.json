@@ -5202,5 +5202,9 @@
   {
     "presetId": "168800e3-2f41-47fb-b606-1f96fdd627fc",
     "presetName": "Ranged master clue preset"
+  },
+  {
+    "presetId": "58155135-8840-425c-8d45-315a46e8082a",
+    "presetName": "Melee Rago Normal Mode"
   }
 ]
