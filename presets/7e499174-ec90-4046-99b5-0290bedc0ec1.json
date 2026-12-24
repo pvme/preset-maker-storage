@@ -1,6 +1,6 @@
 {
   "presetName": "Solo Zamorak 2000% Melee-Ranged",
-  "presetNotes": "<div>overload at bank, use penance + defence powders</div>eofs: annihilation, gloomfirebow, varanus, sgb",
+  "presetNotes": "<div>overload at bank, use penance + defence powders</div>eofs: gloomfirebow, varanus, sgb",
   "equipmentSlots": [
     {
       "id": "vestmentsofhavochood"
@@ -196,5 +196,5 @@
       "id": "deathsporearrows"
     }
   ],
-  "embedSequence": 1798154800548
+  "embedSequence": 1798154829900
 }
