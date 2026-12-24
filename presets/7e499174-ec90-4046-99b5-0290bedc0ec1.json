@@ -145,6 +145,16 @@
       "slotType": "inventory",
       "slotIndex": 10,
       "description": ""
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 25,
+      "description": "Ammo: Ful"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 18,
+      "description": "Ammo: Wen | Deathspore"
     }
   ],
   "familiar": {
@@ -186,5 +196,5 @@
       "id": "deathsporearrows"
     }
   ],
-  "embedSequence": 1798154758563
+  "embedSequence": 1798154800548
 }
