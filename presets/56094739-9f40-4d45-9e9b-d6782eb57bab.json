@@ -1,0 +1,175 @@
+{
+  "presetName": "Elite Clues",
+  "presetNotes": "- empty slot for clue<div>- second empty spot is for delver's anklet (c)</div><div>- ritual candle is actually supposed to be \"lit candle\"</div><div>- passage of the abyss has (all compact): </div><div>1. skills necklace</div><div>2. amulet of glory</div><div>3. games necklace</div><div>4. combat bracelet</div><div>5. ring of slaying</div><div>6. ring of dueling</div><div>- i would advise getting a second passage of the abyss and putting the other jewelry in it i was being lazy so i havent done it</div><div>- runes in pouch are for spellbook swap: cosmic, astral, law</div><div>- be on lunars with abyssal link relic</div><div><br /></div><div>FYI: you want to make \"compact jewelry\" check out wiki for how to do it</div>",
+  "equipmentSlots": [
+    {
+      "id": "wickedhood"
+    },
+    {
+      "id": "globetrotterbackpack"
+    },
+    {
+      "id": "gote"
+    },
+    {
+      "id": "wildernesssword"
+    },
+    {
+      "id": "globetrotterjacket"
+    },
+    {
+      "id": "enhancedexcalibur"
+    },
+    {
+      "id": "globetrotterlegs"
+    },
+    {
+      "id": "globetrottergloves"
+    },
+    {
+      "id": "globetrotterboots"
+    },
+    {
+      "id": "facetofluck"
+    },
+    {
+      "id": "quiver"
+    },
+    {
+      "id": "passageoftheabyss(red)"
+    }
+  ],
+  "inventorySlots": [
+    {
+      "id": ""
+    },
+    {
+      "id": "ringofkinship"
+    },
+    {
+      "id": "archaeologyteleport"
+    },
+    {
+      "id": "desertamulet4"
+    },
+    {
+      "id": "spirittreere-rooter(used)"
+    },
+    {
+      "id": "enchantedlyre"
+    },
+    {
+      "id": "bigbookopiracy"
+    },
+    {
+      "id": "ectophial"
+    },
+    {
+      "id": "dragonkinlaboratoryteleport"
+    },
+    {
+      "id": "dorgesh-kaansphere"
+    },
+    {
+      "id": "portableobelisk"
+    },
+    {
+      "id": "amuletofnature"
+    },
+    {
+      "id": "skullsceptre"
+    },
+    {
+      "id": "pharaohssceptre"
+    },
+    {
+      "id": "davesspellbook"
+    },
+    {
+      "id": "leelasfavour"
+    },
+    {
+      "id": "varrocktele100"
+    },
+    {
+      "id": "meerkats"
+    },
+    {
+      "id": "graspingpouchblue"
+    },
+    {
+      "id": "cluebag"
+    },
+    {
+      "id": "travellersnecklacec"
+    },
+    {
+      "id": "digsitependantc"
+    },
+    {
+      "id": "enlightenedamuletc"
+    },
+    {
+      "id": "ringofrespawn"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "questcape"
+    },
+    {
+      "id": "dungeoneeringcape"
+    },
+    {
+      "id": "regularritualcandle"
+    }
+  ],
+  "breakdown": [
+    {
+      "slotType": "inventory",
+      "slotIndex": 18,
+      "description": "<br />"
+    }
+  ],
+  "familiar": {
+    "id": "meerkats"
+  },
+  "relics": [
+    {
+      "id": "abyssallink"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "prayers": [
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "aspect": {
+    "id": ""
+  },
+  "ammoSpells": [
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "embedSequence": 1798123964464
+}
