@@ -1,0 +1,220 @@
+{
+  "presetName": "No supplies AFK corp 70 KPH",
+  "presetNotes": "- No overloads, powders, or cannon usage. Ideal for ironmen doing large amounts of AFK corp. <div><br /></div><div>- Dark core is fully tanked and not AOE'd to increase penance prayer generation and prevent legendary pet scavenge from being consumed mid-kill.</div><div><br /></div><div>- Corp can fully drain your magic level over time, leaving you unable to cast penance. Use super restores, dominion marker (best option), or rejuvenate to restore your magic stat.</div><div><br /></div><div>- HIGHLY RECOMMENDED: Place dominion marker every 15 minutes to get a DPS boost and to refresh drained magic levels.</div><div><br /></div><div>- Legendary pet scavenge can miss loot due to RDT, tuna potato, clue scroll, or trophy drops. Exercise caution.</div>",
+  "equipmentSlots": [
+    {
+      "id": "vestmentsofhavochood"
+    },
+    {
+      "id": "igneouskalzuk"
+    },
+    {
+      "id": "amhej"
+    },
+    {
+      "id": "mwspear"
+    },
+    {
+      "id": "vestmentsofhavoctop"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "vestmentsofhavocbottom"
+    },
+    {
+      "id": "glovesofpassage"
+    },
+    {
+      "id": "vestmentsofhavocboots"
+    },
+    {
+      "id": "lotd"
+    },
+    {
+      "id": "zemouregalsnexus"
+    },
+    {
+      "id": "underworldgrimoire4"
+    }
+  ],
+  "inventorySlots": [
+    {
+      "id": "enhancedexcalibur"
+    },
+    {
+      "id": "ancientshard"
+    },
+    {
+      "id": "restore4"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": "notepaper"
+    },
+    {
+      "id": "grimgem"
+    },
+    {
+      "id": "graspingpouchblue"
+    },
+    {
+      "id": "graspingpouchblack"
+    },
+    {
+      "id": "graspingpouchpink"
+    }
+  ],
+  "breakdown": [
+    {
+      "slotType": "equipment",
+      "slotIndex": 1,
+      "description": "120 str cape perk required"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 2,
+      "description": ""
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 2,
+      "description": "<br />"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 3,
+      "description": "Tested with L4E2 / AS4"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 4,
+      "description": "Equilibrium 4 is best-in-slot. Biting 4 works but is less consistent and you can rarely die. Tested with 2nd gizmo Ultimatums 4 / Energizing 2."
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 6,
+      "description": "Bottom perks don't matter, however need 120% adren vestments effect for best revo++ rotation."
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 7,
+      "description": "Enhanced w/ enchantment"
+    },
+    {
+      "slotType": "inventory",
+      "slotIndex": 23,
+      "description": "notepaper regen bracelets if you cba"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 9,
+      "description": "imbued"
+    },
+    {
+      "slotType": "equipment",
+      "slotIndex": 10,
+      "description": "lesser bone shield"
+    }
+  ],
+  "familiar": {
+    "id": "legendpetscav"
+  },
+  "relics": [
+    {
+      "id": "furyofthesmall"
+    },
+    {
+      "id": "conservationofenergy"
+    },
+    {
+      "id": "persistentrage"
+    }
+  ],
+  "prayers": [
+    {
+      "id": "soulsplit"
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "aspect": {
+    "id": "penanceaspect"
+  },
+  "ammoSpells": [
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    },
+    {
+      "id": ""
+    }
+  ],
+  "embedSequence": 1798595581707
+}
